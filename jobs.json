@@ -1,5 +1,386 @@
 [
   {
+    "dedupeKey": "job:917e191d-f92a-4f62-a371-c9db6ecb0b61",
+    "companyId": "company_f690060d2199c2b83e6e3eb66be19326",
+    "company": "Instacart",
+    "companyDomain": "instacart.com",
+    "role": "Senior/Principal Product Manager - Consumer",
+    "applyUrl": "https://www.landed.jobs/jobs/917e191d-f92a-4f62-a371-c9db6ecb0b61?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A917e191d-f92a-4f62-a371-c9db6ecb0b61",
+    "location": "🌐 Remote (Canada, US)",
+    "locations": [
+      "Canada",
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "principal",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-12-21T19:07:26.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "YC S12",
+      "$10.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:bf77662b-2bbd-496a-a68e-e3a15b9525fa",
+    "companyId": "company_f690060d2199c2b83e6e3eb66be19326",
+    "company": "Instacart",
+    "companyDomain": "instacart.com",
+    "role": "Senior/Principal Product Manager - Consumer",
+    "applyUrl": "https://www.landed.jobs/jobs/bf77662b-2bbd-496a-a68e-e3a15b9525fa?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Abf77662b-2bbd-496a-a68e-e3a15b9525fa",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "principal",
+    "skills": [
+      "product strategy"
+    ],
+    "posted": "2026-12-21T19:07:24.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "YC S12",
+      "$10.8B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:96ab7d58-55c0-4f51-8fe7-299c97791174",
+    "companyId": "company_fc590e5b569b658b9ef1eaf2f058ff43",
+    "company": "Supabase",
+    "companyDomain": "supabase.com",
+    "role": "Senior Product Designer",
+    "applyUrl": "https://www.landed.jobs/jobs/96ab7d58-55c0-4f51-8fe7-299c97791174?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A96ab7d58-55c0-4f51-8fe7-299c97791174",
+    "location": "🌐 Remote (Worldwide)",
+    "locations": [
+      "Remote, Global"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "senior",
+    "skills": [
+      "Postgres",
+      "Vector Search",
+      "Figma"
+    ],
+    "posted": "2026-12-21T17:28:47.079Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$10B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:2b9a399f-23bf-4e10-b114-230a79cf52af",
+    "companyId": "company_d44331c910ed5795dcf0803f1f8c018d",
+    "company": "Claroty",
+    "companyDomain": "claroty.com",
+    "role": "Senior Backend Engineer (Python) - US Public Sector [US Citizenship Required]",
+    "applyUrl": "https://www.landed.jobs/jobs/2b9a399f-23bf-4e10-b114-230a79cf52af?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A2b9a399f-23bf-4e10-b114-230a79cf52af",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "Go",
+      "microservices",
+      "REST APIs",
+      "event-driven backend components",
+      "Apache Kafka",
+      "React",
+      "AWS GovCloud",
+      "SQL"
+    ],
+    "posted": "2026-12-21T00:55:30.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Security 50",
+      "$3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:2ef9d48f-21f8-4d06-8bc0-3288ab229ae6",
+    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
+    "company": "CrowdStrike",
+    "companyDomain": "crowdstrike.com",
+    "role": "Principal Product Manager, AI Systems (Remote)",
+    "applyUrl": "https://www.landed.jobs/jobs/2ef9d48f-21f8-4d06-8bc0-3288ab229ae6?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A2ef9d48f-21f8-4d06-8bc0-3288ab229ae6",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "principal",
+    "skills": [
+      "agentic systems",
+      "product strategy"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$194B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:36b6da1f-eb81-46cd-83c1-1b635cc42dd9",
+    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
+    "company": "CrowdStrike",
+    "companyDomain": "crowdstrike.com",
+    "role": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+    "applyUrl": "https://www.landed.jobs/jobs/36b6da1f-eb81-46cd-83c1-1b635cc42dd9?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A36b6da1f-eb81-46cd-83c1-1b635cc42dd9",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$194B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:950785ed-2284-4fff-af29-415b13f05f8c",
+    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
+    "company": "CrowdStrike",
+    "companyDomain": "crowdstrike.com",
+    "role": "Principal AI Platform Strategist, Cyber Superintelligence Lab",
+    "applyUrl": "https://www.landed.jobs/jobs/950785ed-2284-4fff-af29-415b13f05f8c?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A950785ed-2284-4fff-af29-415b13f05f8c",
+    "location": "🌐 Remote (US, Canada)",
+    "locations": [
+      "US",
+      "Canada"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "principal",
+    "skills": [
+      "agentic systems"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$194B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:e3e2a1b7-8f93-4647-8a36-07f7c73598f4",
+    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
+    "company": "CrowdStrike",
+    "companyDomain": "crowdstrike.com",
+    "role": "Principal AI Engineer, AI Systems (Remote)",
+    "applyUrl": "https://www.landed.jobs/jobs/e3e2a1b7-8f93-4647-8a36-07f7c73598f4?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ae3e2a1b7-8f93-4647-8a36-07f7c73598f4",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "principal",
+    "skills": [
+      "agentic systems"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$194B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:f8284bef-31e1-49d2-a13e-d990bce28439",
+    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
+    "company": "CrowdStrike",
+    "companyDomain": "crowdstrike.com",
+    "role": "Threat Emulation & Exposure Management Manager (Remote)",
+    "applyUrl": "https://www.landed.jobs/jobs/f8284bef-31e1-49d2-a13e-d990bce28439?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Af8284bef-31e1-49d2-a13e-d990bce28439",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "security",
+    "level": "senior",
+    "skills": [
+      "penetration testing"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$194B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:096ba57d-28fa-4997-8c6e-3c6b638891a5",
+    "companyId": "company_d44331c910ed5795dcf0803f1f8c018d",
+    "company": "Claroty",
+    "companyDomain": "claroty.com",
+    "role": "OT Cybersecurity Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/096ba57d-28fa-4997-8c6e-3c6b638891a5?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A096ba57d-28fa-4997-8c6e-3c6b638891a5",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "security",
+    "level": "mid",
+    "skills": [
+      "Python",
+      "SQL",
+      "Azure",
+      "Power BI"
+    ],
+    "posted": "2026-12-20T15:08:29.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Security 50",
+      "$3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:04e8eca1-78dd-41eb-bc1b-d976acba377e",
+    "companyId": "company_4ae8cbd53871b54bd75d691dba393e7e",
+    "company": "Upwind Security",
+    "companyDomain": "upwind.io",
+    "role": "Backend Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/04e8eca1-78dd-41eb-bc1b-d976acba377e?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A04e8eca1-78dd-41eb-bc1b-d976acba377e",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "entry",
+    "skills": [
+      "Redis",
+      "ElasticSearch",
+      "AWS",
+      "Azure",
+      "Kubernetes",
+      "Docker",
+      "Java",
+      "Golang",
+      "CI/CD",
+      "microservices"
+    ],
+    "posted": "2026-12-20T12:15:59.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Cloud Infra 50",
+      "$1.5B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:810fb821-baae-406b-abd8-fa7def5a697e",
+    "companyId": "company_d44331c910ed5795dcf0803f1f8c018d",
+    "company": "Claroty",
+    "companyDomain": "claroty.com",
+    "role": "Senior Product Manager, Healthcare",
+    "applyUrl": "https://www.landed.jobs/jobs/810fb821-baae-406b-abd8-fa7def5a697e?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A810fb821-baae-406b-abd8-fa7def5a697e",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-20T06:46:13.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Security 50",
+      "$3B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:14370f88-5a93-4e9d-a366-55b8e56811fa",
+    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
+    "company": "Palo Alto Networks",
+    "companyDomain": "paloaltonetworks.com",
+    "role": "Accelerator Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/14370f88-5a93-4e9d-a366-55b8e56811fa?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A14370f88-5a93-4e9d-a366-55b8e56811fa",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "JavaScript",
+      "LLM",
+      "Kubernetes",
+      "Docker",
+      "AWS",
+      "Azure",
+      "Terraform",
+      "CI/CD"
+    ],
+    "posted": "2026-12-20T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$270B valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:3279f49e-eaca-4c76-a110-dd7836ad5346",
+    "companyId": "company_07467d1a2512db17fe4e725c197a08ca",
+    "company": "VAST Data",
+    "companyDomain": "vastdata.com",
+    "role": "Software Engineer, Performance Optimization (C/C++)",
+    "applyUrl": "https://www.landed.jobs/jobs/3279f49e-eaca-4c76-a110-dd7836ad5346?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A3279f49e-eaca-4c76-a110-dd7836ad5346",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "",
+    "skills": [
+      "C++"
+    ],
+    "posted": "2026-12-19T01:55:49.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Hot 200",
+      "$30B valuation"
+    ]
+  },
+  {
     "dedupeKey": "job:dd131f80-975a-4a30-ba9d-1280d0cff059",
     "companyId": "company_07467d1a2512db17fe4e725c197a08ca",
     "company": "VAST Data",
@@ -24,34 +405,6 @@
     "companyBadges": [
       "TrueUp Hot 200",
       "$30B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:096ba57d-28fa-4997-8c6e-3c6b638891a5",
-    "companyId": "company_d44331c910ed5795dcf0803f1f8c018d",
-    "company": "Claroty",
-    "companyDomain": "claroty.com",
-    "role": "OT Cybersecurity Architect",
-    "applyUrl": "https://www.landed.jobs/jobs/096ba57d-28fa-4997-8c6e-3c6b638891a5?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A096ba57d-28fa-4997-8c6e-3c6b638891a5",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "security",
-    "level": "mid",
-    "skills": [
-      "Python",
-      "SQL",
-      "Azure",
-      "Power BI"
-    ],
-    "posted": "2026-12-19T01:12:55.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$3B valuation"
     ]
   },
   {
@@ -191,6 +544,29 @@
     "companyBadges": [
       "TrueUp Future of Work 50",
       "$750M valuation"
+    ]
+  },
+  {
+    "dedupeKey": "job:a7ae6a23-3d85-44be-bbb1-7e0afd23c506",
+    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
+    "company": "Palo Alto Networks",
+    "companyDomain": "paloaltonetworks.com",
+    "role": "Senior Manager, Threat Research (Unit 42)",
+    "applyUrl": "https://www.landed.jobs/jobs/a7ae6a23-3d85-44be-bbb1-7e0afd23c506?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Aa7ae6a23-3d85-44be-bbb1-7e0afd23c506",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Boston, MA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "security",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-19T00:00:00.000Z",
+    "companyTier": "A",
+    "companyBadges": [
+      "TrueUp Power 50",
+      "$270B valuation"
     ]
   },
   {
@@ -722,29 +1098,6 @@
     ]
   },
   {
-    "dedupeKey": "job:810fb821-baae-406b-abd8-fa7def5a697e",
-    "companyId": "company_d44331c910ed5795dcf0803f1f8c018d",
-    "company": "Claroty",
-    "companyDomain": "claroty.com",
-    "role": "Senior Product Manager, Healthcare",
-    "applyUrl": "https://www.landed.jobs/jobs/810fb821-baae-406b-abd8-fa7def5a697e?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A810fb821-baae-406b-abd8-fa7def5a697e",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-18T19:17:54.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$3B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:8abebedd-3a35-4a7a-9628-2450c2544b84",
     "companyId": "company_96c60d82b0354a609a3b5df3f07fe92e",
     "company": "Cyera",
@@ -1096,7 +1449,7 @@
     "companyId": "company_37bbc022604b452fc21d467ea5101670",
     "company": "Harness",
     "companyDomain": "harness.io",
-    "role": "Senior Appsec Sales Engineer",
+    "role": "Senior Appsec Sales Engineer - East Coast",
     "applyUrl": "https://www.landed.jobs/jobs/0466a1c8-c048-4439-8b1a-0bd60b99047c?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A0466a1c8-c048-4439-8b1a-0bd60b99047c",
     "location": "🌐 Remote (US)",
     "locations": [
@@ -1665,35 +2018,6 @@
     "companyBadges": [
       "TrueUp Remote 200",
       "$7.8B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:fd2e9f0c-fb28-491d-ac85-125b300841db",
-    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
-    "company": "CrowdStrike",
-    "companyDomain": "crowdstrike.com",
-    "role": "Sr. Intelligence Analyst II, CAO Elite (PST/MST, Remote)",
-    "applyUrl": "https://www.landed.jobs/jobs/fd2e9f0c-fb28-491d-ac85-125b300841db?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Afd2e9f0c-fb28-491d-ac85-125b300841db",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "security",
-    "level": "c_level",
-    "skills": [
-      "threat hunting",
-      "intelligence analysis",
-      "incident response",
-      "security operations",
-      "AI technologies"
-    ],
-    "posted": "2026-12-18T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Cloud Infra 50",
-      "$194B valuation"
     ]
   },
   {
@@ -2322,39 +2646,6 @@
     ]
   },
   {
-    "dedupeKey": "job:2b9a399f-23bf-4e10-b114-230a79cf52af",
-    "companyId": "company_d44331c910ed5795dcf0803f1f8c018d",
-    "company": "Claroty",
-    "companyDomain": "claroty.com",
-    "role": "Senior Backend Engineer (Python) - US Public Sector [US Citizenship Required]",
-    "applyUrl": "https://www.landed.jobs/jobs/2b9a399f-23bf-4e10-b114-230a79cf52af?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A2b9a399f-23bf-4e10-b114-230a79cf52af",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "Go",
-      "microservices",
-      "REST APIs",
-      "event-driven backend components",
-      "Apache Kafka",
-      "React",
-      "AWS GovCloud",
-      "SQL"
-    ],
-    "posted": "2026-12-17T18:04:59.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$3B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:6ead7012-d1c2-4265-a0ee-d20159631505",
     "companyId": "company_e550cf8bae3f0d98d405838238702947",
     "company": "Motive",
@@ -2815,32 +3106,6 @@
     ]
   },
   {
-    "dedupeKey": "job:0e371eb1-ddea-4d68-83c8-50b65b6ccbea",
-    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
-    "company": "CrowdStrike",
-    "companyDomain": "crowdstrike.com",
-    "role": "Principal Security Researcher, Agentic Red Teaming (Remote)",
-    "applyUrl": "https://www.landed.jobs/jobs/0e371eb1-ddea-4d68-83c8-50b65b6ccbea?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A0e371eb1-ddea-4d68-83c8-50b65b6ccbea",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "security",
-    "level": "principal",
-    "skills": [
-      "AI agents",
-      "LLM"
-    ],
-    "posted": "2026-12-17T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Cloud Infra 50",
-      "$194B valuation"
-    ]
-  },
-  {
     "dedupeKey": "job:1a7770d9-1d06-43bf-ac7b-d52463ecd481",
     "companyId": "company_1411e994b70efbb47875c9e3174a2954",
     "company": "NVIDIA",
@@ -2958,141 +3223,12 @@
     ]
   },
   {
-    "dedupeKey": "job:c29ccd48-61fd-449f-8ba7-eb4c7c869ea5",
-    "companyId": "company_a8ba89e0fdb5a6e1ac1ee6ccce7cb058",
-    "company": "CrowdStrike",
-    "companyDomain": "crowdstrike.com",
-    "role": "Regional Sales Engineer (Remote)",
-    "applyUrl": "https://www.landed.jobs/jobs/c29ccd48-61fd-449f-8ba7-eb4c7c869ea5?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ac29ccd48-61fd-449f-8ba7-eb4c7c869ea5",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "AWS",
-      "Azure"
-    ],
-    "posted": "2026-12-17T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Cloud Infra 50",
-      "$194B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f14f6183-68f2-4f53-a458-91b5fae65aa4",
-    "companyId": "company_7cce6156243b1cbd4d14bc2f2a0c8d49",
-    "company": "Palo Alto Networks",
-    "companyDomain": "paloaltonetworks.com",
-    "role": "Solutions Consultant 2, Strategics",
-    "applyUrl": "https://www.landed.jobs/jobs/f14f6183-68f2-4f53-a458-91b5fae65aa4?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Af14f6183-68f2-4f53-a458-91b5fae65aa4",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Seattle, WA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-17T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$270B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:fe11c865-6ead-4504-9ceb-02b2003a7960",
-    "companyId": "company_6268792d1010ee198befb473acab3907",
-    "company": "Salesforce",
-    "companyDomain": "salesforce.com",
-    "role": "Principal Solution Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/fe11c865-6ead-4504-9ceb-02b2003a7960?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Afe11c865-6ead-4504-9ceb-02b2003a7960",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "New York City, NY",
-      "Florida, FL"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "principal",
-    "skills": [
-      "Salesforce",
-      "AI agents"
-    ],
-    "posted": "2026-12-17T00:00:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Power 50",
-      "$151B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:026757fe-5df9-4c25-be95-0a0eaf6f1d1e",
-    "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
-    "company": "Tailscale",
-    "companyDomain": "tailscale.com",
-    "role": "Group Product Manager, On-Prem",
-    "applyUrl": "https://www.landed.jobs/jobs/026757fe-5df9-4c25-be95-0a0eaf6f1d1e?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A026757fe-5df9-4c25-be95-0a0eaf6f1d1e",
-    "location": "🌐 Remote (US, Canada)",
-    "locations": [
-      "US",
-      "Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "director",
-    "skills": [
-      "distributed systems"
-    ],
-    "posted": "2026-12-16T23:37:02.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$1.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:504a7db5-1610-4cc8-9e5b-5a65f23287c3",
-    "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
-    "company": "Tailscale",
-    "companyDomain": "tailscale.com",
-    "role": "Group Product Manager, On-Prem",
-    "applyUrl": "https://www.landed.jobs/jobs/504a7db5-1610-4cc8-9e5b-5a65f23287c3?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A504a7db5-1610-4cc8-9e5b-5a65f23287c3",
-    "location": "🌐 Remote (Canada, US)",
-    "locations": [
-      "Canada",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "",
-    "skills": [
-      "distributed systems"
-    ],
-    "posted": "2026-12-16T23:37:00.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$1.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:96938e86-55f8-496b-a101-cabc816f07e1",
-    "companyId": "company_f690060d2199c2b83e6e3eb66be19326",
-    "company": "Instacart",
-    "companyDomain": "instacart.com",
-    "role": "Data Science PhD Intern",
-    "applyUrl": "https://www.landed.jobs/jobs/96938e86-55f8-496b-a101-cabc816f07e1?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A96938e86-55f8-496b-a101-cabc816f07e1",
+    "dedupeKey": "job:0d97594b-2e68-49b0-a96f-0fbef67b2afa",
+    "companyId": "company_887c4433efad2c2e488eb916f1c8445d",
+    "company": "Amgen",
+    "companyDomain": "amgen.com",
+    "role": "Associate Data Scientist",
+    "applyUrl": "https://www.landed.jobs/jobs/0d97594b-2e68-49b0-a96f-0fbef67b2afa?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A0d97594b-2e68-49b0-a96f-0fbef67b2afa",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -3100,460 +3236,77 @@
     "remote": "remote",
     "region": "remote",
     "family": "data_science_analytics",
-    "level": "intern",
-    "skills": [
-      "Go"
-    ],
-    "posted": "2026-12-16T23:01:23.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "YC S12",
-      "$10.8B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:b77b6f14-1925-4a9d-a018-b6fe4bb65631",
-    "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
-    "company": "Tailscale",
-    "companyDomain": "tailscale.com",
-    "role": "Product Design Manager: Networking & Console",
-    "applyUrl": "https://www.landed.jobs/jobs/b77b6f14-1925-4a9d-a018-b6fe4bb65631?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ab77b6f14-1925-4a9d-a018-b6fe4bb65631",
-    "location": "🌐 Remote (US, Canada)",
-    "locations": [
-      "US",
-      "Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-16T22:58:08.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$1.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f1bde811-44ff-4bae-a244-73b3aca5df34",
-    "companyId": "company_89d67db902b60f76d14c1ab95e81f3fe",
-    "company": "Tailscale",
-    "companyDomain": "tailscale.com",
-    "role": "Product Design Manager: Networking & Console",
-    "applyUrl": "https://www.landed.jobs/jobs/f1bde811-44ff-4bae-a244-73b3aca5df34?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Af1bde811-44ff-4bae-a244-73b3aca5df34",
-    "location": "🌐 Remote (Canada, US)",
-    "locations": [
-      "Canada",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-16T22:58:05.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$1.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:3c1be7e9-f4f9-4a0c-82c9-d40df17d3b94",
-    "companyId": "company_067a3ff791863417522f914224a554a8",
-    "company": "Cloudflare",
-    "companyDomain": "cloudflare.com",
-    "role": "Senior Customer Engineer SLED (Chicago or St Louis)",
-    "applyUrl": "https://www.landed.jobs/jobs/3c1be7e9-f4f9-4a0c-82c9-d40df17d3b94?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A3c1be7e9-f4f9-4a0c-82c9-d40df17d3b94",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Chicago, IL",
-      "St. Louis, MO"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "LLM",
-      "RAG",
-      "prompt engineering"
-    ],
-    "posted": "2026-12-16T22:35:09.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$99B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:04e8eca1-78dd-41eb-bc1b-d976acba377e",
-    "companyId": "company_4ae8cbd53871b54bd75d691dba393e7e",
-    "company": "Upwind Security",
-    "companyDomain": "upwind.io",
-    "role": "Backend Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/04e8eca1-78dd-41eb-bc1b-d976acba377e?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A04e8eca1-78dd-41eb-bc1b-d976acba377e",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "entry",
-    "skills": [
-      "Redis",
-      "ElasticSearch",
-      "AWS",
-      "Azure",
-      "Kubernetes",
-      "Docker",
-      "Java",
-      "Golang",
-      "CI/CD",
-      "microservices"
-    ],
-    "posted": "2026-12-16T22:30:33.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Cloud Infra 50",
-      "$1.5B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:6be07c20-b9ab-443b-9bbd-55d5dec0208f",
-    "companyId": "company_84dc88fce520b35dabff64f64af112cb",
-    "company": "Grafana Labs",
-    "companyDomain": "grafana.com",
-    "role": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote",
-    "applyUrl": "https://www.landed.jobs/jobs/6be07c20-b9ab-443b-9bbd-55d5dec0208f?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A6be07c20-b9ab-443b-9bbd-55d5dec0208f",
-    "location": "🌐 Remote (UK, Australia, Canada +5)",
-    "locations": [
-      "UK",
-      "Australia",
-      "Canada",
-      "Germany",
-      "Ireland",
-      "Spain",
-      "Sweden",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "fine-tuning",
-      "prompting",
-      "Python",
-      "PyTorch",
-      "GPU training",
-      "vLLM"
-    ],
-    "posted": "2026-12-16T22:18:36.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f49b2446-8300-4844-b5ac-15f0bf7ee3ea",
-    "companyId": "company_84dc88fce520b35dabff64f64af112cb",
-    "company": "Grafana Labs",
-    "companyDomain": "grafana.com",
-    "role": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Spain | Remote",
-    "applyUrl": "https://www.landed.jobs/jobs/f49b2446-8300-4844-b5ac-15f0bf7ee3ea?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Af49b2446-8300-4844-b5ac-15f0bf7ee3ea",
-    "location": "🌐 Remote (Spain, Australia, Canada +5)",
-    "locations": [
-      "Spain",
-      "Australia",
-      "Canada",
-      "Germany",
-      "Ireland",
-      "Sweden",
-      "UK",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "fine-tuning",
-      "prompting",
-      "Python",
-      "PyTorch",
-      "GPU training",
-      "vLLM"
-    ],
-    "posted": "2026-12-16T22:18:34.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:34574681-9743-4f27-944b-088c24bca8bd",
-    "companyId": "company_84dc88fce520b35dabff64f64af112cb",
-    "company": "Grafana Labs",
-    "companyDomain": "grafana.com",
-    "role": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote",
-    "applyUrl": "https://www.landed.jobs/jobs/34574681-9743-4f27-944b-088c24bca8bd?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A34574681-9743-4f27-944b-088c24bca8bd",
-    "location": "🌐 Remote (Ireland, Australia, Canada +5)",
-    "locations": [
-      "Australia",
-      "Canada",
-      "Germany",
-      "Ireland",
-      "Spain",
-      "Sweden",
-      "UK",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "fine-tuning",
-      "prompting",
-      "Python",
-      "PyTorch",
-      "GPU training",
-      "vLLM"
-    ],
-    "posted": "2026-12-16T22:18:32.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:7b290a54-0903-4e1c-aae6-bcf87eb66455",
-    "companyId": "company_84dc88fce520b35dabff64f64af112cb",
-    "company": "Grafana Labs",
-    "companyDomain": "grafana.com",
-    "role": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote",
-    "applyUrl": "https://www.landed.jobs/jobs/7b290a54-0903-4e1c-aae6-bcf87eb66455?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A7b290a54-0903-4e1c-aae6-bcf87eb66455",
-    "location": "🌐 Remote (Germany, Australia, Canada +5)",
-    "locations": [
-      "Germany",
-      "Australia",
-      "Canada",
-      "Ireland",
-      "Spain",
-      "Sweden",
-      "UK",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "fine-tuning",
-      "prompting",
-      "Python",
-      "PyTorch",
-      "GPU training",
-      "vLLM"
-    ],
-    "posted": "2026-12-16T22:18:30.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:1f82b5f0-d3ed-413a-90ae-f8aa2323728f",
-    "companyId": "company_84dc88fce520b35dabff64f64af112cb",
-    "company": "Grafana Labs",
-    "companyDomain": "grafana.com",
-    "role": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Sweden | Remote",
-    "applyUrl": "https://www.landed.jobs/jobs/1f82b5f0-d3ed-413a-90ae-f8aa2323728f?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A1f82b5f0-d3ed-413a-90ae-f8aa2323728f",
-    "location": "🌐 Remote (Sweden, Australia, Canada +5)",
-    "locations": [
-      "Sweden",
-      "Australia",
-      "Canada",
-      "Germany",
-      "Ireland",
-      "Spain",
-      "UK",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "fine-tuning",
-      "prompting",
-      "Python",
-      "PyTorch",
-      "GPU training",
-      "vLLM"
-    ],
-    "posted": "2026-12-16T22:18:29.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Open Source 50",
-      "$6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:ba15feea-9ef6-48bc-82a0-13086a31e8e8",
-    "companyId": "company_0a1f950e8e136294da54a54b58d54f15",
-    "company": "Dataiku",
-    "companyDomain": "dataiku.com",
-    "role": "Sales Engineer - West",
-    "applyUrl": "https://www.landed.jobs/jobs/ba15feea-9ef6-48bc-82a0-13086a31e8e8?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Aba15feea-9ef6-48bc-82a0-13086a31e8e8",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "",
-    "skills": [
-      "AI agents",
-      "AWS",
-      "Azure"
-    ],
-    "posted": "2026-12-16T21:56:23.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "$3.7B valuation",
-      "Series F"
-    ]
-  },
-  {
-    "dedupeKey": "job:87e00c24-3e1a-4de7-8c38-b83241511f81",
-    "companyId": "company_aae2cd954ca20347de7cbd1759e366b8",
-    "company": "IREN",
-    "companyDomain": "iren.com",
-    "role": "Operations Engineer II, HPC",
-    "applyUrl": "https://www.landed.jobs/jobs/87e00c24-3e1a-4de7-8c38-b83241511f81?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A87e00c24-3e1a-4de7-8c38-b83241511f81",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Texas, TX"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
     "level": "mid",
     "skills": [
-      "Kubernetes",
-      "node",
-      "Observability",
-      "Python"
-    ],
-    "posted": "2026-12-16T21:44:31.098Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$13.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:ad6e597c-ce1a-4894-993f-08d2a0e9ae63",
-    "companyId": "company_aae2cd954ca20347de7cbd1759e366b8",
-    "company": "IREN",
-    "companyDomain": "iren.com",
-    "role": "Senior Billing & Metering Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/ad6e597c-ce1a-4894-993f-08d2a0e9ae63?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Aad6e597c-ce1a-4894-993f-08d2a0e9ae63",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Texas, TX"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
       "Python",
-      "SQL",
-      "Airflow",
-      "dbt",
-      "continuous integration",
-      "SOC 2",
       "AWS",
-      "Azure"
+      "Google Cloud",
+      "Azure",
+      "Databricks"
     ],
-    "posted": "2026-12-16T20:05:21.261Z",
-    "companyTier": "A",
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Hot 200",
-      "$13.2B valuation"
+      "Public"
     ]
   },
   {
-    "dedupeKey": "job:8f9bbcec-b3c9-4e99-8d4b-db972dc419ce",
-    "companyId": "company_6cd957379a1b5ae0fdd1bfa0636841b4",
-    "company": "Together AI",
-    "companyDomain": "together.ai",
-    "role": "CX Operations Technical Specialist",
-    "applyUrl": "https://www.landed.jobs/jobs/8f9bbcec-b3c9-4e99-8d4b-db972dc419ce?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A8f9bbcec-b3c9-4e99-8d4b-db972dc419ce",
+    "dedupeKey": "job:a1185748-32f9-46de-99ba-af77cff75aa1",
+    "companyId": "company_77def3268f5a6166cd4b7161af017d33",
+    "company": "Natera",
+    "companyDomain": "natera.com",
+    "role": "Associate Director, RWD Analytics – Spatial Transcriptomics & Reverse Translation",
+    "applyUrl": "https://www.landed.jobs/jobs/a1185748-32f9-46de-99ba-af77cff75aa1?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Aa1185748-32f9-46de-99ba-af77cff75aa1",
     "location": "🌐 Remote (US)",
     "locations": [
-      "San Francisco, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "",
-    "skills": [
-      "AI agents"
-    ],
-    "posted": "2026-12-16T19:35:20.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$8.3B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:ae0279fb-be6d-4324-8716-1e8738a9c374",
-    "companyId": "company_20a83b42cd540c2fcdee61e4f14793ed",
-    "company": "GitLab",
-    "companyDomain": "gitlab.com",
-    "role": "Senior Engineering Manager, GitLab Delivery",
-    "applyUrl": "https://www.landed.jobs/jobs/ae0279fb-be6d-4324-8716-1e8738a9c374?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Aae0279fb-be6d-4324-8716-1e8738a9c374",
-    "location": "🌐 Remote (Canada, US)",
-    "locations": [
-      "Canada",
       "US"
     ],
     "remote": "remote",
     "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Continuous Delivery",
-      "containerization",
-      "agentic workflows"
-    ],
-    "posted": "2026-12-16T18:59:40.000Z",
-    "companyTier": "A",
+    "family": "research_science",
+    "level": "director",
+    "skills": [],
+    "posted": "2026-12-20T18:51:52.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Remote 200",
-      "$5.8B valuation"
+      "$38.4B valuation",
+      "Public"
     ]
   },
   {
-    "dedupeKey": "job:0a7722bd-a8f4-43ce-94a7-af781b312614",
-    "companyId": "company_2b7af83bb366df4cd45b0d05cd7f4084",
-    "company": "Assort Health",
-    "companyDomain": "assorthealth.com",
-    "role": "Senior Solutions Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/0a7722bd-a8f4-43ce-94a7-af781b312614?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A0a7722bd-a8f4-43ce-94a7-af781b312614",
-    "location": "🌐 Remote (US)",
+    "dedupeKey": "job:d48d4d87-f81c-4ed0-b93b-2d169c477bcc",
+    "companyId": "company_ee809967254d3e0a72e623eecbcb8f74",
+    "company": "EverCommerce",
+    "companyDomain": "evercommerce.com",
+    "role": "EverPro- Business System Analyst (Remote US)",
+    "applyUrl": "https://www.landed.jobs/jobs/d48d4d87-f81c-4ed0-b93b-2d169c477bcc?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ad48d4d87-f81c-4ed0-b93b-2d169c477bcc",
+    "location": "🌐 Remote (US, Canada)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [
+      "SFDC",
+      "Zendesk"
+    ],
+    "posted": "2026-12-20T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$2.2B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:388b15f6-14ec-4d43-aa34-7ba888a24688",
+    "companyId": "company_8449deaf698f084ef9e527b134e4765d",
+    "company": "Vega",
+    "companyDomain": "vega.io",
+    "role": "Sales Engineering Director, East",
+    "applyUrl": "https://www.landed.jobs/jobs/388b15f6-14ec-4d43-aa34-7ba888a24688?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A388b15f6-14ec-4d43-aa34-7ba888a24688",
+    "location": "🌐 Remote (UK, US)",
     "locations": [
       "US"
     ],
@@ -3561,148 +3314,17 @@
     "region": "remote",
     "family": "developer_relations_solutions",
     "level": "senior",
-    "skills": [],
-    "posted": "2026-12-16T18:22:58.856Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp HealthTech 50",
-      "$1.2B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f7f23e93-71d7-4b0b-8bed-ff77b6f212cf",
-    "companyId": "company_e215e7f0632b5dcf7cfe0ddc13e85c35",
-    "company": "ŌURA",
-    "companyDomain": "ouraring.com",
-    "role": "Business Manager, Product Pricing & Forecasting",
-    "applyUrl": "https://www.landed.jobs/jobs/f7f23e93-71d7-4b0b-8bed-ff77b6f212cf?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Af7f23e93-71d7-4b0b-8bed-ff77b6f212cf",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "senior",
     "skills": [
-      "Product Strategy",
-      "SQL",
-      "Tableau",
-      "financial modeling"
+      "AWS",
+      "Azure",
+      "GCP",
+      "SIEM platforms"
     ],
-    "posted": "2026-12-16T18:21:53.000Z",
-    "companyTier": "A",
+    "posted": "2026-12-19T00:33:07.000Z",
+    "companyTier": "B",
     "companyBadges": [
-      "TrueUp Hardware 50",
-      "$11B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:8638ff6f-8a3e-4251-9924-0f769058a7fc",
-    "companyId": "company_9ea79d0d119ecb49ac45fb78f11ecb30",
-    "company": "Zscaler",
-    "companyDomain": "zscaler.com",
-    "role": "Sr. Staff Threat Hunter",
-    "applyUrl": "https://www.landed.jobs/jobs/8638ff6f-8a3e-4251-9924-0f769058a7fc?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A8638ff6f-8a3e-4251-9924-0f769058a7fc",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "California, CA",
-      "Santa Clara, CA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "security",
-    "level": "staff",
-    "skills": [],
-    "posted": "2026-12-16T18:18:20.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Security 50",
-      "$24.4B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:f00eb50c-b728-461f-9635-ed920abe79e0",
-    "companyId": "company_87066233c6368d7d1a7989e95a31df2f",
-    "company": "Quora",
-    "companyDomain": "quora.com",
-    "role": "Software Engineer New Grad, Machine Learning Platform - Quora (Remote)",
-    "applyUrl": "https://www.landed.jobs/jobs/f00eb50c-b728-461f-9635-ed920abe79e0?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Af00eb50c-b728-461f-9635-ed920abe79e0",
-    "location": "🌐 Remote (US, Canada)",
-    "locations": [
-      "US",
-      "Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "entry",
-    "skills": [
-      "distributed systems",
-      "LLMs",
-      "model serving",
-      "PyTorch",
-      "TensorFlow"
-    ],
-    "posted": "2026-12-16T18:13:24.820Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$500M valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:c8831866-29a7-44c3-999e-6b32a478e032",
-    "companyId": "company_de328221ccf63f8fe8ae82d90fe7c4d4",
-    "company": "Nscale",
-    "companyDomain": "nscale.com",
-    "role": "Principal Technical Product Manager, Deployment Automation",
-    "applyUrl": "https://www.landed.jobs/jobs/c8831866-29a7-44c3-999e-6b32a478e032?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ac8831866-29a7-44c3-999e-6b32a478e032",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "San Francisco, CA",
-      "Seattle, WA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "principal",
-    "skills": [
-      "observability",
-      "AWS"
-    ],
-    "posted": "2026-12-16T16:57:02.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Hot 200",
-      "$14.6B valuation"
-    ]
-  },
-  {
-    "dedupeKey": "job:1671aaee-6231-4c52-94cc-848df4aebe79",
-    "companyId": "company_20a83b42cd540c2fcdee61e4f14793ed",
-    "company": "GitLab",
-    "companyDomain": "gitlab.com",
-    "role": "Senior UX Designer, Marketing",
-    "applyUrl": "https://www.landed.jobs/jobs/1671aaee-6231-4c52-94cc-848df4aebe79?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A1671aaee-6231-4c52-94cc-848df4aebe79",
-    "location": "🌐 Remote (Canada, US)",
-    "locations": [
-      "Canada",
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [
-      "Figma",
-      "A/B testing"
-    ],
-    "posted": "2026-12-16T16:51:18.000Z",
-    "companyTier": "A",
-    "companyBadges": [
-      "TrueUp Remote 200",
-      "$5.8B valuation"
+      "$700M valuation",
+      "Series B"
     ]
   },
   {
@@ -3756,34 +3378,6 @@
     "companyBadges": [
       "$3B valuation",
       "Series D"
-    ]
-  },
-  {
-    "dedupeKey": "job:388b15f6-14ec-4d43-aa34-7ba888a24688",
-    "companyId": "company_8449deaf698f084ef9e527b134e4765d",
-    "company": "Vega",
-    "companyDomain": "vega.io",
-    "role": "Sales Engineering Director, East",
-    "applyUrl": "https://www.landed.jobs/jobs/388b15f6-14ec-4d43-aa34-7ba888a24688?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A388b15f6-14ec-4d43-aa34-7ba888a24688",
-    "location": "🌐 Remote (UK, US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "AWS",
-      "Azure",
-      "GCP",
-      "SIEM platforms"
-    ],
-    "posted": "2026-12-18T22:50:29.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$700M valuation",
-      "Series B"
     ]
   },
   {
@@ -4581,33 +4175,6 @@
     ]
   },
   {
-    "dedupeKey": "job:2ece0a2d-79a6-490e-a552-8ea7bc20a57a",
-    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
-    "company": "Cisco",
-    "companyDomain": "cisco.com",
-    "role": "Senior Software Engineer - ThousandEyes (Remote)",
-    "applyUrl": "https://www.landed.jobs/jobs/2ece0a2d-79a6-490e-a552-8ea7bc20a57a?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A2ece0a2d-79a6-490e-a552-8ea7bc20a57a",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Austin, TX"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Java",
-      "Kafka",
-      "Kubernetes",
-      "distributed systems"
-    ],
-    "posted": "2026-12-18T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:312ff9e5-ee1c-4804-a504-28e721c09ae3",
     "companyId": "company_d7b824f4372bb3451701af40e8055d08",
     "company": "Thomson Reuters",
@@ -4690,6 +4257,32 @@
     ]
   },
   {
+    "dedupeKey": "job:59f695d0-bd9e-486f-a304-4c0b6f6d1833",
+    "companyId": "company_20751c6afb30b56e8243e199076331ba",
+    "company": "CDW",
+    "companyDomain": "cdw.com",
+    "role": "Consulting Solutions Architect – HI",
+    "applyUrl": "https://www.landed.jobs/jobs/59f695d0-bd9e-486f-a304-4c0b6f6d1833?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A59f695d0-bd9e-486f-a304-4c0b6f6d1833",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "containers",
+      "Kubernetes"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.9B valuation",
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:77679602-e268-49a7-9572-c1a599807649",
     "companyId": "company_9a07434be71a9928b313a764639073c9",
     "company": "Hewlett Packard Enterprise",
@@ -4710,6 +4303,32 @@
     "companyTier": "B",
     "companyBadges": [
       "$74.2B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:7d80b2e8-4688-45bd-a4b4-22953b7cb626",
+    "companyId": "company_7349adb1e0982b0b117b6ca1bd096c75",
+    "company": "Trimble",
+    "companyDomain": "trimble.com",
+    "role": "Software Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/7d80b2e8-4688-45bd-a4b4-22953b7cb626?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A7d80b2e8-4688-45bd-a4b4-22953b7cb626",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "principal",
+    "skills": [
+      "C#",
+      "LLMs"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$13.2B valuation",
       "Public"
     ]
   },
@@ -4807,6 +4426,31 @@
     "posted": "2026-12-18T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:9d485200-31ae-4283-9de8-00028fbdf32b",
+    "companyId": "company_20751c6afb30b56e8243e199076331ba",
+    "company": "CDW",
+    "companyDomain": "cdw.com",
+    "role": "Engineer-Managed Services, AWS",
+    "applyUrl": "https://www.landed.jobs/jobs/9d485200-31ae-4283-9de8-00028fbdf32b?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A9d485200-31ae-4283-9de8-00028fbdf32b",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "mid",
+    "skills": [
+      "AWS"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.9B valuation",
       "Public"
     ]
   },
@@ -4927,6 +4571,33 @@
     ]
   },
   {
+    "dedupeKey": "job:c8c1fdad-8585-4537-8629-a7229a309768",
+    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
+    "company": "Cisco",
+    "companyDomain": "cisco.com",
+    "role": "Software QA Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/c8c1fdad-8585-4537-8629-a7229a309768?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ac8c1fdad-8585-4537-8629-a7229a309768",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Python",
+      "Java",
+      "CI/CD",
+      "AWS"
+    ],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:cdaec9ec-7688-4b77-acff-5c3c63d6c02b",
     "companyId": "company_ee809967254d3e0a72e623eecbcb8f74",
     "company": "EverCommerce",
@@ -4949,6 +4620,28 @@
     "companyTier": "B",
     "companyBadges": [
       "$2.2B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:d0f30f26-9b59-4493-91c1-785ce271e2c5",
+    "companyId": "company_da51505795a3f650af3f7423264a3526",
+    "company": "Motorola Solutions",
+    "companyDomain": "motorolasolutions.com",
+    "role": "Business System Analyst - Oracle EBS/ Cloud Finance",
+    "applyUrl": "https://www.landed.jobs/jobs/d0f30f26-9b59-4493-91c1-785ce271e2c5?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ad0f30f26-9b59-4493-91c1-785ce271e2c5",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-18T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
       "Public"
     ]
   },
@@ -4983,25 +4676,33 @@
     ]
   },
   {
-    "dedupeKey": "job:d6ab5c2e-b549-4160-b438-7a59efe95965",
-    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
-    "company": "Cisco",
-    "companyDomain": "cisco.com",
-    "role": "Senior Software Engineer - ThousandEyes (Remote)",
-    "applyUrl": "https://www.landed.jobs/jobs/d6ab5c2e-b549-4160-b438-7a59efe95965?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ad6ab5c2e-b549-4160-b438-7a59efe95965",
+    "dedupeKey": "job:eac7a679-9c88-4bb2-8865-36421051c7a2",
+    "companyId": "company_d0f12616c140b9ab5b1f640d7ad48d2c",
+    "company": "Capital One",
+    "companyDomain": "capitalone.com",
+    "role": "Sr. Staff Data Engineer (Remote -Eligible)",
+    "applyUrl": "https://www.landed.jobs/jobs/eac7a679-9c88-4bb2-8865-36421051c7a2?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Aeac7a679-9c88-4bb2-8865-36421051c7a2",
     "location": "🌐 Remote (US)",
     "locations": [
-      "Austin, TX"
+      "McLean, VA",
+      "US",
+      "Richmond, VA",
+      "New York City, NY"
     ],
     "remote": "remote",
     "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
+    "family": "data_engineering",
+    "level": "staff",
     "skills": [
+      "Python",
       "Java",
+      "Scala",
+      "SQL",
       "Kafka",
-      "Kubernetes",
-      "distributed systems"
+      "Spark",
+      "Snowflake",
+      "Databricks",
+      "AWS"
     ],
     "posted": "2026-12-18T00:00:00.000Z",
     "companyTier": "B",
@@ -5448,35 +5149,6 @@
     ]
   },
   {
-    "dedupeKey": "job:b5581ccc-53a1-444c-bf1e-e403243b5eef",
-    "companyId": "company_ff5ad0cf448833958ae8a75a7fab75c9",
-    "company": "BILL",
-    "companyDomain": "bill.com",
-    "role": "Principal Product Data Analyst",
-    "applyUrl": "https://www.landed.jobs/jobs/b5581ccc-53a1-444c-bf1e-e403243b5eef?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ab5581ccc-53a1-444c-bf1e-e403243b5eef",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "principal",
-    "skills": [
-      "SQL",
-      "Tableau",
-      "product strategy",
-      "Go",
-      "Python"
-    ],
-    "posted": "2026-12-17T18:13:15.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$4.5B valuation",
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:887011ed-222d-4e9a-b762-853e4768a9bc",
     "companyId": "company_26b9cccfe247fdbad310d5b6fa03f8f0",
     "company": "Docker, Inc",
@@ -5586,42 +5258,6 @@
     "companyBadges": [
       "$560M valuation",
       "Series B"
-    ]
-  },
-  {
-    "dedupeKey": "job:2f6afdf2-3365-4ed0-9eff-4a7f983851db",
-    "companyId": "company_a4e07925a11111b3cb3498667168fd07",
-    "company": "Oyster®",
-    "companyDomain": "oysterhr.com",
-    "role": "Senior AI Solutions Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/2f6afdf2-3365-4ed0-9eff-4a7f983851db?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A2f6afdf2-3365-4ed0-9eff-4a7f983851db",
-    "location": "🌐 Remote (Romania, Ireland, Portugal +5)",
-    "locations": [
-      "Romania",
-      "Ireland",
-      "Portugal",
-      "UK",
-      "Spain",
-      "Brazil",
-      "Poland",
-      "Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "senior",
-    "skills": [
-      "LLMs",
-      "AI agents",
-      "Python",
-      "JavaScript",
-      "SQL"
-    ],
-    "posted": "2026-12-17T13:30:38.229Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$1.2B valuation",
-      "Series D"
     ]
   },
   {
@@ -5833,6 +5469,70 @@
     ]
   },
   {
+    "dedupeKey": "job:1277f5ea-74b1-4289-96d1-77257e0ea80b",
+    "companyId": "company_fadb933e10d3fc3dba65bdde4c675c1d",
+    "company": "Cisco",
+    "companyDomain": "cisco.com",
+    "role": "Software Engineer -- Splunk Platform Authorization",
+    "applyUrl": "https://www.landed.jobs/jobs/1277f5ea-74b1-4289-96d1-77257e0ea80b?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A1277f5ea-74b1-4289-96d1-77257e0ea80b",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Boulder, CO",
+      "Birmingham, AL",
+      "Phoenix, AZ",
+      "Little Rock, AR",
+      "Denver, CO",
+      "Hartford, CT",
+      "Dover, DE",
+      "Miami, FL",
+      "Georgia",
+      "Honolulu, HI",
+      "Boise, ID",
+      "Chicago, IL",
+      "Indianapolis, IN",
+      "West Des Moines, IA",
+      "Topeka, KS",
+      "Frankfort, KY",
+      "Baton Rouge, LA",
+      "Augusta, ME",
+      "US",
+      "Minneapolis, MN",
+      "Jackson, MS",
+      "Clayton, MO",
+      "Helena, MT",
+      "Lincoln, NE",
+      "Reno, NV",
+      "Concord, NH",
+      "Santa Fe, NM",
+      "Richfield, OH",
+      "Oklahoma City, OK",
+      "Portland, OR",
+      "Philadelphia, PA",
+      "Providence, RI",
+      "Columbia, SC",
+      "Pierre, SD",
+      "Nashville, TN",
+      "Austin, TX",
+      "Salt Lake City, UT",
+      "Montpelier, VT",
+      "Appleton, WI",
+      "Cheyenne, WY"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "distributed systems",
+      "Go"
+    ],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "Public"
+    ]
+  },
+  {
     "dedupeKey": "job:16830e58-0395-4b1d-b8c4-a7b2c330c996",
     "companyId": "company_67037bf0aa492bd826e82f670f46e6ba",
     "company": "Nike",
@@ -5984,6 +5684,35 @@
     "companyTier": "B",
     "companyBadges": [
       "$28.8B valuation",
+      "Public"
+    ]
+  },
+  {
+    "dedupeKey": "job:34a9d293-03db-4340-af4b-55c430a927de",
+    "companyId": "company_20751c6afb30b56e8243e199076331ba",
+    "company": "CDW",
+    "companyDomain": "cdw.com",
+    "role": "Consulting Engineer – Government Cloud Managed Services",
+    "applyUrl": "https://www.landed.jobs/jobs/34a9d293-03db-4340-af4b-55c430a927de?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A34a9d293-03db-4340-af4b-55c430a927de",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "AWS",
+      "Google Cloud",
+      "Azure",
+      "Infrastructure as Code",
+      "observability"
+    ],
+    "posted": "2026-12-17T00:00:00.000Z",
+    "companyTier": "B",
+    "companyBadges": [
+      "$18.9B valuation",
       "Public"
     ]
   },
@@ -6148,31 +5877,26 @@
     ]
   },
   {
-    "dedupeKey": "job:6e0e8726-7c5d-4a5b-9122-178dffda996a",
-    "companyId": "company_20751c6afb30b56e8243e199076331ba",
-    "company": "CDW",
-    "companyDomain": "cdw.com",
-    "role": "AI Forward Deployed Engineering Lead - Customer Pod",
-    "applyUrl": "https://www.landed.jobs/jobs/6e0e8726-7c5d-4a5b-9122-178dffda996a?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A6e0e8726-7c5d-4a5b-9122-178dffda996a",
+    "dedupeKey": "job:69bc1755-0a85-49ae-a060-f2dac1a140f4",
+    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
+    "company": "Medtronic",
+    "companyDomain": "medtronic.com",
+    "role": "Endoscopy Clinical Specialist",
+    "applyUrl": "https://www.landed.jobs/jobs/69bc1755-0a85-49ae-a060-f2dac1a140f4?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A69bc1755-0a85-49ae-a060-f2dac1a140f4",
     "location": "🌐 Remote (US)",
     "locations": [
-      "US"
+      "Baltimore, MD",
+      "US",
+      "Washington, D.C., DC"
     ],
     "remote": "remote",
     "region": "remote",
     "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [
-      "observability",
-      "large language models",
-      "retrieval-augmented generation",
-      "agentic workflows",
-      "Azure"
-    ],
+    "level": "mid",
+    "skills": [],
     "posted": "2026-12-17T00:00:00.000Z",
     "companyTier": "B",
     "companyBadges": [
-      "$18.9B valuation",
       "Public"
     ]
   },
@@ -6438,28 +6162,6 @@
     ]
   },
   {
-    "dedupeKey": "job:be8179de-a285-45be-903d-4d25d90eb55b",
-    "companyId": "company_0b0a2e208e003d9ffe3c5fae5c685c0c",
-    "company": "Medtronic",
-    "companyDomain": "medtronic.com",
-    "role": "Sr. EP Mapping Specialist - CAS, Portland, Maine",
-    "applyUrl": "https://www.landed.jobs/jobs/be8179de-a285-45be-903d-4d25d90eb55b?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Abe8179de-a285-45be-903d-4d25d90eb55b",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Portland, ME"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-17T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
     "dedupeKey": "job:befeeba0-18b7-4f19-bfeb-1ec36835f304",
     "companyId": "company_6740a0e6dd230350eae2c785d4105c9c",
     "company": "ITW",
@@ -6493,12 +6195,206 @@
     ]
   },
   {
-    "dedupeKey": "job:d9a6ee7f-4fb0-4715-8f36-f6e0c22b5615",
-    "companyId": "company_80641756e29e927f68609b3cba4f009d",
-    "company": "Zimmer Biomet",
-    "companyDomain": "zimmerbiomet.com",
-    "role": "Director of AO & PSI",
-    "applyUrl": "https://www.landed.jobs/jobs/d9a6ee7f-4fb0-4715-8f36-f6e0c22b5615?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ad9a6ee7f-4fb0-4715-8f36-f6e0c22b5615",
+    "dedupeKey": "job:543815d3-2cea-481c-889f-8765d9a2c12f",
+    "companyId": "company_42e615200a9745c7935d5f5f2cf04184",
+    "company": "Bluestone Physician Services",
+    "companyDomain": "bluestonemd.com",
+    "role": "Principal Value Based Care (VBC) Analyst",
+    "applyUrl": "https://www.landed.jobs/jobs/543815d3-2cea-481c-889f-8765d9a2c12f?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A543815d3-2cea-481c-889f-8765d9a2c12f",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Florida, NY",
+      "Minnesota, MN",
+      "Wisconsin, WI"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "principal",
+    "skills": [
+      "Tableau",
+      "Looker",
+      "Power BI",
+      "Financial Modeling"
+    ],
+    "posted": "2026-12-21T23:08:14.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:8d1f70be-6f25-4351-abc8-bcfee24f07b4",
+    "companyId": "company_13ad1fc42e2806f17ea1137c1ccbfc34",
+    "company": "Guidehealth",
+    "companyDomain": "guidehealth.com",
+    "role": "Technical Product Manager",
+    "applyUrl": "https://www.landed.jobs/jobs/8d1f70be-6f25-4351-abc8-bcfee24f07b4?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A8d1f70be-6f25-4351-abc8-bcfee24f07b4",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Boston, MA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "senior",
+    "skills": [
+      "LLM"
+    ],
+    "posted": "2026-12-21T22:57:24.256Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:a59e3dc3-4a58-4578-9685-31d00b92ad15",
+    "companyId": "company_c02b82e715379be7961bca6767f9f45d",
+    "company": "Absurd (YC F25)",
+    "companyDomain": "absurd.com",
+    "role": "Solutions Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/a59e3dc3-4a58-4578-9685-31d00b92ad15?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Aa59e3dc3-4a58-4578-9685-31d00b92ad15",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "",
+    "skills": [
+      "Snowflake",
+      "BigQuery",
+      "Databricks",
+      "dbt"
+    ],
+    "posted": "2026-12-21T21:25:59.422Z",
+    "companyTier": "C",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:eabc5c12-882c-47bd-b2fa-5f08bd7a35af",
+    "companyId": "company_6bba785ca505e34dee5c9f536f06a929",
+    "company": "Runlayer",
+    "companyDomain": "runlayer.com",
+    "role": "Applied AI Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/eabc5c12-882c-47bd-b2fa-5f08bd7a35af?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Aeabc5c12-882c-47bd-b2fa-5f08bd7a35af",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "New York City, NY",
+      "San Francisco, CA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "go",
+      "Python",
+      "TypeScript",
+      "LLMs",
+      "marketing automation"
+    ],
+    "posted": "2026-12-21T19:54:48.375Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Seed"
+    ]
+  },
+  {
+    "dedupeKey": "job:5ecc9d08-945e-4f96-8b19-b7fb049e5ee7",
+    "companyId": "company_eb46fe7b13e0275685d11d1945299981",
+    "company": "Conduent",
+    "companyDomain": "conduent.com",
+    "role": "IT Testing Engineer II (MMIS)",
+    "applyUrl": "https://www.landed.jobs/jobs/5ecc9d08-945e-4f96-8b19-b7fb049e5ee7?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A5ecc9d08-945e-4f96-8b19-b7fb049e5ee7",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "SQL"
+    ],
+    "posted": "2026-12-21T19:22:41.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:095f1dd8-1480-40ce-aa92-95e961a94795",
+    "companyId": "company_eb46fe7b13e0275685d11d1945299981",
+    "company": "Conduent",
+    "companyDomain": "conduent.com",
+    "role": "IT Testing Engineer II (MMIS)",
+    "applyUrl": "https://www.landed.jobs/jobs/095f1dd8-1480-40ce-aa92-95e961a94795?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A095f1dd8-1480-40ce-aa92-95e961a94795",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "SQL"
+    ],
+    "posted": "2026-12-21T18:43:35.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:0b42ce9a-02d2-4fa9-8690-d0acb695fecc",
+    "companyId": "company_d8b7f39a7084fba66d744caf2bf27cba",
+    "company": "Intradiem",
+    "companyDomain": "intradiem.com",
+    "role": "Application Deployment Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/0b42ce9a-02d2-4fa9-8690-d0acb695fecc?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A0b42ce9a-02d2-4fa9-8690-d0acb695fecc",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "continuous integration"
+    ],
+    "posted": "2026-12-21T17:50:40.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:78ffabf7-0799-4bc5-8acb-625fcf1cdbda",
+    "companyId": "company_c794a87d5321887ba519e9967e83cb43",
+    "company": "Motional",
+    "companyDomain": "motional.com",
+    "role": "Staff Engineer Team Lead, Autonomy Actions Sustaining",
+    "applyUrl": "https://www.landed.jobs/jobs/78ffabf7-0799-4bc5-8acb-625fcf1cdbda?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A78ffabf7-0799-4bc5-8acb-625fcf1cdbda",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Boston, MA",
+      "Las Vegas, NV",
+      "Pittsburgh, PA",
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "staff",
+    "skills": [
+      "C++"
+    ],
+    "posted": "2026-12-21T17:08:06.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:e69c72c7-abef-4e42-9cef-26a09a42c894",
+    "companyId": "company_3b018767d44278dd37ee00a7b121c7b7",
+    "company": "Mirantis",
+    "companyDomain": "mirantis.com",
+    "role": "Technical Product Manager, Kubernetes Services – remote in the US",
+    "applyUrl": "https://www.landed.jobs/jobs/e69c72c7-abef-4e42-9cef-26a09a42c894?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ae69c72c7-abef-4e42-9cef-26a09a42c894",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -6506,51 +6402,50 @@
     "remote": "remote",
     "region": "remote",
     "family": "product_management",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-17T00:00:00.000Z",
-    "companyTier": "B",
+    "level": "senior",
+    "skills": [
+      "Kubernetes",
+      "node"
+    ],
+    "posted": "2026-12-21T16:05:24.022Z",
+    "companyTier": "C",
     "companyBadges": [
-      "Public"
+      "Series B"
     ]
   },
   {
-    "dedupeKey": "job:f3747258-6fd4-4336-8fb7-b4afc33bd4c6",
-    "companyId": "company_24c2b9e4b9000c3604d698b0098fe283",
-    "company": "Unity Technologies",
-    "companyDomain": "unity.com",
-    "role": "Senior Product Security Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/f3747258-6fd4-4336-8fb7-b4afc33bd4c6?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Af3747258-6fd4-4336-8fb7-b4afc33bd4c6",
+    "dedupeKey": "job:92d414a1-b712-4b71-84b0-5d911d05baaa",
+    "companyId": "company_d5f0d53f8b627f708d11254c322a3de2",
+    "company": "Keyfactor",
+    "companyDomain": "keyfactor.com",
+    "role": "Senior Security Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/92d414a1-b712-4b71-84b0-5d911d05baaa?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A92d414a1-b712-4b71-84b0-5d911d05baaa",
     "location": "🌐 Remote (US)",
     "locations": [
-      "San Francisco, CA",
-      "Mountain View, CA"
+      "US"
     ],
     "remote": "remote",
     "region": "remote",
     "family": "security",
-    "level": "staff",
+    "level": "senior",
     "skills": [
-      "security architecture",
-      "AI-native products",
-      "LLM integrations",
-      "agent workflows",
+      "Kubernetes",
+      "Infrastructure as Code",
       "CI/CD"
     ],
-    "posted": "2026-12-17T00:00:00.000Z",
-    "companyTier": "B",
+    "posted": "2026-12-21T15:33:08.000Z",
+    "companyTier": "C",
     "companyBadges": [
-      "$13.8B valuation",
-      "Public"
+      "$1B valuation"
     ]
   },
   {
-    "dedupeKey": "job:fb3f826e-39f4-4260-8e97-25b9554820d8",
-    "companyId": "company_5e71c745e9b173cdc74762fae31f70b1",
-    "company": "Akamai Technologies",
-    "companyDomain": "akamai.com",
-    "role": "Principal Product Manager Lead",
-    "applyUrl": "https://www.landed.jobs/jobs/fb3f826e-39f4-4260-8e97-25b9554820d8?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Afb3f826e-39f4-4260-8e97-25b9554820d8",
+    "dedupeKey": "job:dbfb7d37-dfce-4ad2-a185-29c06c08407e",
+    "companyId": "company_dcb6d7cba6355fb1b989e6aeaa99ea5b",
+    "company": "Pearson",
+    "companyDomain": "pearson.com",
+    "role": "Principal, Portfolio Management",
+    "applyUrl": "https://www.landed.jobs/jobs/dbfb7d37-dfce-4ad2-a185-29c06c08407e?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Adbfb7d37-dfce-4ad2-a185-29c06c08407e",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -6560,22 +6455,154 @@
     "family": "product_management",
     "level": "principal",
     "skills": [
-      "AI agents"
+      "go"
     ],
-    "posted": "2026-12-17T00:00:00.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$15.1B valuation",
-      "Public"
-    ]
+    "posted": "2026-12-21T14:52:16.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:19a4eb50-9100-49f5-b84c-706f5ba74b2b",
-    "companyId": "company_ff4b7edc9dcad53121a6330809d381c1",
-    "company": "NICE",
-    "companyDomain": "nice.com",
-    "role": "Senior DevOps Engineer - (US Night Shift 10pm - 6am)",
-    "applyUrl": "https://www.landed.jobs/jobs/19a4eb50-9100-49f5-b84c-706f5ba74b2b?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A19a4eb50-9100-49f5-b84c-706f5ba74b2b",
+    "dedupeKey": "job:3ebb01d3-ce68-43f1-8df9-618ab8745946",
+    "companyId": "company_cd5cf260ca194db483cba58978b3083a",
+    "company": "RR Donnelley",
+    "companyDomain": "rrd.com",
+    "role": "Packaging Production Artist",
+    "applyUrl": "https://www.landed.jobs/jobs/3ebb01d3-ce68-43f1-8df9-618ab8745946?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A3ebb01d3-ce68-43f1-8df9-618ab8745946",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "De Pere, WI"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "design_research",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-21T13:51:57.527Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:bdf3ba88-f68f-4175-9bda-84afd54f038a",
+    "companyId": "company_6a7e812bdf6bc0122b85ff2ec33328ae",
+    "company": "Yudrio, Inc",
+    "companyDomain": "yudrio.com",
+    "role": "Salesforce Technical Architect (Remote)",
+    "applyUrl": "https://www.landed.jobs/jobs/bdf3ba88-f68f-4175-9bda-84afd54f038a?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Abdf3ba88-f68f-4175-9bda-84afd54f038a",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Leesburg, VA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Salesforce Service Cloud",
+      "Salesforce Experience Cloud / Community Cloud",
+      "Apex",
+      "Lightning Web Components",
+      "Flows",
+      "validation rules",
+      "custom objects",
+      "reports, dashboards",
+      "CI/CD and Salesforce DevOps tools such as Copado"
+    ],
+    "posted": "2026-12-21T03:30:57.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c5b217a5-d133-4a08-b88f-6b4a224287f3",
+    "companyId": "company_0356fd034dd1d4cd826c885b72a5ee21",
+    "company": "Travoom",
+    "companyDomain": "travoom.com",
+    "role": "Principal Blockchain, Payments, Gambling & Exchange Architect Rust",
+    "applyUrl": "https://www.landed.jobs/jobs/c5b217a5-d133-4a08-b88f-6b4a224287f3?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ac5b217a5-d133-4a08-b88f-6b4a224287f3",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "principal",
+    "skills": [
+      "payment processing",
+      "Rust",
+      "AWS",
+      "PostgreSQL",
+      "Docker",
+      "CI/CD",
+      "PCI DSS"
+    ],
+    "posted": "2026-12-21T03:02:52.338Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:2390f16a-f506-4517-bdad-a493d919f18e",
+    "companyId": "company_0356fd034dd1d4cd826c885b72a5ee21",
+    "company": "Travoom",
+    "companyDomain": "travoom.com",
+    "role": "Principal Backend Architect – Rust & Distributed Systems",
+    "applyUrl": "https://www.landed.jobs/jobs/2390f16a-f506-4517-bdad-a493d919f18e?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A2390f16a-f506-4517-bdad-a493d919f18e",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "principal",
+    "skills": [
+      "Rust",
+      "Distributed Systems",
+      "recommendation systems",
+      "microservices",
+      "gRPC",
+      "REST APIs"
+    ],
+    "posted": "2026-12-21T03:02:27.259Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:46b1bd3b-747f-435a-a3e8-9520ad208cc4",
+    "companyId": "company_a0fd358ca9128d586abfc75a2563ec93",
+    "company": "ImagineX",
+    "companyDomain": "imaginexdigital.com",
+    "role": "Data Technical Team Lead",
+    "applyUrl": "https://www.landed.jobs/jobs/46b1bd3b-747f-435a-a3e8-9520ad208cc4?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A46b1bd3b-747f-435a-a3e8-9520ad208cc4",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "staff",
+    "skills": [
+      "AWS",
+      "Spark",
+      "SQL",
+      "js",
+      "Angular",
+      "PostgreSQL",
+      "PHP",
+      "CI/CD",
+      "Datadog"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:8289e67d-295f-4852-bc9c-bae0eab41ef4",
+    "companyId": "company_eb46fe7b13e0275685d11d1945299981",
+    "company": "Conduent",
+    "companyDomain": "conduent.com",
+    "role": "IT Testing Engineer II (MMIS)",
+    "applyUrl": "https://www.landed.jobs/jobs/8289e67d-295f-4852-bc9c-bae0eab41ef4?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A8289e67d-295f-4852-bc9c-bae0eab41ef4",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -6583,151 +6610,243 @@
     "remote": "remote",
     "region": "remote",
     "family": "software_engineering",
-    "level": "senior",
+    "level": "mid",
     "skills": [
-      "CI/CD",
-      "AWS",
-      "Kubernetes",
-      "Terraform"
+      "SQL"
     ],
-    "posted": "2026-12-16T22:55:52.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$5.8B valuation",
-      "Public"
-    ]
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:12d19d43-97f2-4b37-a7e1-516775b7cfb4",
-    "companyId": "company_5e71c745e9b173cdc74762fae31f70b1",
-    "company": "Akamai Technologies",
-    "companyDomain": "akamai.com",
-    "role": "Solutions Architect II",
-    "applyUrl": "https://www.landed.jobs/jobs/12d19d43-97f2-4b37-a7e1-516775b7cfb4?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A12d19d43-97f2-4b37-a7e1-516775b7cfb4",
+    "dedupeKey": "job:93b3a7e0-b756-43f7-a090-9c1179285da2",
+    "companyId": "company_4ba02b31fcc5a83464184e3c8d208cb9",
+    "company": "LivaNova",
+    "companyDomain": "livanova.com",
+    "role": "Principal Firmware Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/93b3a7e0-b756-43f7-a090-9c1179285da2?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A93b3a7e0-b756-43f7-a090-9c1179285da2",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "principal",
+    "skills": [],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:a280d646-3de5-4852-add8-748ab6053007",
+    "companyId": "company_a3a653d32d3211f4c3313c501b8403b4",
+    "company": "Core & Main",
+    "companyDomain": "coreandmain.com",
+    "role": "Mgr, Enterprise Automation",
+    "applyUrl": "https://www.landed.jobs/jobs/a280d646-3de5-4852-add8-748ab6053007?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Aa280d646-3de5-4852-add8-748ab6053007",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Missouri, MO",
+      "Delaware, DE",
+      "Wisconsin, WI",
+      "Washington, WA",
+      "Virginia, South Africa",
+      "Texas, TX",
+      "Tennessee, TN",
+      "South Carolina, SC",
+      "Pennsylvania, PA",
+      "Oregon, OR",
+      "Oklahoma, OK",
+      "Ohio, OH",
+      "New York City, NY",
+      "Nevada, NV",
+      "New Mexico, NM",
+      "New Hampshire, NH",
+      "North Dakota, ND",
+      "North Carolina, NC",
+      "Mississippi, MS",
+      "Kansas, KS",
+      "Minnesota, MN",
+      "Utah, UT",
+      "Michigan, MI",
+      "Maryland, Australia",
+      "Louisiana, MO",
+      "Kentucky, KY",
+      "Indiana, IN",
+      "Idaho, ID",
+      "Massachusetts, MA",
+      "Georgia",
+      "Florida, FL",
+      "Connecticut, CT",
+      "Colorado, Brazil",
+      "California, CA",
+      "Arizona, Honduras",
+      "Arkansas, AR",
+      "Alabama, NY",
+      "Illinois, IL",
+      "Maine, WI",
+      "South Dakota, SD",
+      "Iowa, LA",
+      "Nebraska, NE",
+      "Rhode Island, RI",
+      "West Virginia, WV",
+      "New Jersey, NJ",
+      "Alaska, AK",
+      "Wyoming, WY",
+      "Montana, MT",
+      "Hawaii, HI"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c4c41641-938e-4251-95ce-3e9cbf37d51c",
+    "companyId": "company_fef9f621a80b7345926ab700483fa24e",
+    "company": "Infoblox",
+    "companyDomain": "infoblox.com",
+    "role": "Senior Staff - IT Product Owner",
+    "applyUrl": "https://www.landed.jobs/jobs/c4c41641-938e-4251-95ce-3e9cbf37d51c?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ac4c41641-938e-4251-95ce-3e9cbf37d51c",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "product_management",
+    "level": "staff",
+    "skills": [
+      "go",
+      "Salesforce"
+    ],
+    "posted": "2026-12-21T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:74ecb6f8-09cd-4d0f-8550-72139d93af92",
+    "companyId": "company_35dbd8e30cd14bccf1c3d1dda3bcfc3e",
+    "company": "Alice (Formerly ActiveFence)",
+    "companyDomain": "alice.io",
+    "role": "Principal AI Research Cybersecurity Scientist (East Coast)",
+    "applyUrl": "https://www.landed.jobs/jobs/74ecb6f8-09cd-4d0f-8550-72139d93af92?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A74ecb6f8-09cd-4d0f-8550-72139d93af92",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "research_science",
+    "level": "principal",
+    "skills": [
+      "Python",
+      "PyTorch",
+      "LLMs",
+      "foundation models",
+      "benchmarking",
+      "evaluation methodologies",
+      "autonomous security agents",
+      "vulnerability research",
+      "penetration-testing automation",
+      "LLM red teaming",
+      "adversarial machine learning",
+      "prompt injection"
+    ],
+    "posted": "2026-12-20T22:37:30.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:2813470c-5a5f-4acb-aff3-122a04c40bf6",
+    "companyId": "company_335ee9c382ade6387d387b386d64ddb3",
+    "company": "Vi",
+    "companyDomain": "vi.co",
+    "role": "Senior Applied AI Engineer - Operate",
+    "applyUrl": "https://www.landed.jobs/jobs/2813470c-5a5f-4acb-aff3-122a04c40bf6?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A2813470c-5a5f-4acb-aff3-122a04c40bf6",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Remote (EST/PST/CT)"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "senior",
+    "skills": [
+      "AI agents",
+      "LLMs",
+      "go",
+      "Python",
+      "TypeScript",
+      "Node",
+      "AWS",
+      "containers",
+      "CI/CD"
+    ],
+    "posted": "2026-12-20T19:02:53.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:04872f77-f0b1-4c2d-a3f6-a242ca769353",
+    "companyId": "company_0e63ff83a00e95cd002c534c88510e1d",
+    "company": "Seneca Holdings",
+    "companyDomain": "senecaholdings.com",
+    "role": "IT Junior Developer",
+    "applyUrl": "https://www.landed.jobs/jobs/04872f77-f0b1-4c2d-a3f6-a242ca769353?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A04872f77-f0b1-4c2d-a3f6-a242ca769353",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Chantilly, VA"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "entry",
+    "skills": [
+      "js",
+      ".Net",
+      "REST APIs",
+      "SQL",
+      "CI/CD"
+    ],
+    "posted": "2026-12-20T17:51:10.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:8d3f2c1a-4598-4ef2-92cb-44992450b270",
+    "companyId": "company_2a39a8b7c12e0429380a2553ac7271e3",
+    "company": "Classiq",
+    "companyDomain": "classiq.io",
+    "role": "Quantum Solutions Architect",
+    "applyUrl": "https://www.landed.jobs/jobs/8d3f2c1a-4598-4ef2-92cb-44992450b270?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A8d3f2c1a-4598-4ef2-92cb-44992450b270",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Chicago, IL"
     ],
     "remote": "remote",
     "region": "remote",
     "family": "developer_relations_solutions",
     "level": "mid",
     "skills": [],
-    "posted": "2026-12-16T22:15:08.000Z",
-    "companyTier": "B",
+    "posted": "2026-12-20T16:15:21.000Z",
+    "companyTier": "C",
     "companyBadges": [
-      "$15.1B valuation",
-      "Public"
+      "Series C"
     ]
   },
   {
-    "dedupeKey": "job:d4e28dbe-1716-4a0e-b0d2-95a736342e68",
-    "companyId": "company_77def3268f5a6166cd4b7161af017d33",
-    "company": "Natera",
-    "companyDomain": "natera.com",
-    "role": "Senior LIMS Systems Engineer (contract)",
-    "applyUrl": "https://www.landed.jobs/jobs/d4e28dbe-1716-4a0e-b0d2-95a736342e68?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ad4e28dbe-1716-4a0e-b0d2-95a736342e68",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [
-      "Python",
-      "SQL",
-      "REST APIs"
-    ],
-    "posted": "2026-12-16T20:58:42.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$38.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:069e5800-9a4b-47d6-8255-7743d2f6b489",
-    "companyId": "company_e49bea78acf14f5d1cc797297d3e2be4",
-    "company": "Everpure",
-    "companyDomain": "everpuredata.com",
-    "role": "Senior Pre-Sales Systems Engineer, Higher EDU (Rockies)",
-    "applyUrl": "https://www.landed.jobs/jobs/069e5800-9a4b-47d6-8255-7743d2f6b489?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A069e5800-9a4b-47d6-8255-7743d2f6b489",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Colorado, Brazil",
-      "Colorado, CO",
-      "Wyoming, WY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-16T19:54:56.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$25.6B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:a1561d59-779e-4cc2-8ffd-d32555a6550f",
-    "companyId": "company_77def3268f5a6166cd4b7161af017d33",
-    "company": "Natera",
-    "companyDomain": "natera.com",
-    "role": "Sr Product Manager, Billing",
-    "applyUrl": "https://www.landed.jobs/jobs/a1561d59-779e-4cc2-8ffd-d32555a6550f?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Aa1561d59-779e-4cc2-8ffd-d32555a6550f",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [
-      "LLM"
-    ],
-    "posted": "2026-12-16T19:09:52.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$38.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:4dbff6a9-136a-47fa-9517-960627fa7724",
-    "companyId": "company_220909dc28d23739fe4ba8eb6a06df6c",
-    "company": "Life360",
-    "companyDomain": "life360.com",
-    "role": "Senior Product Manager, Ads Platform",
-    "applyUrl": "https://www.landed.jobs/jobs/4dbff6a9-136a-47fa-9517-960627fa7724?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A4dbff6a9-136a-47fa-9517-960627fa7724",
-    "location": "🌐 Remote (US, Canada)",
-    "locations": [
-      "US",
-      "Canada"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-16T18:53:45.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$6.5B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:c4aff692-ab6e-48e0-b8a4-271ca8ed0682",
-    "companyId": "company_77def3268f5a6166cd4b7161af017d33",
-    "company": "Natera",
-    "companyDomain": "natera.com",
-    "role": "Associate Director, Computational Biology - Translational Research",
-    "applyUrl": "https://www.landed.jobs/jobs/c4aff692-ab6e-48e0-b8a4-271ca8ed0682?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ac4aff692-ab6e-48e0-b8a4-271ca8ed0682",
+    "dedupeKey": "job:228e75c7-c462-4bb3-9bff-82866bb4c919",
+    "companyId": "company_189955ec55b3192ec5e0dc7ac61be672",
+    "company": "Cardurion Pharmaceuticals",
+    "companyDomain": "cardurion.com",
+    "role": "Director Statistical Programming",
+    "applyUrl": "https://www.landed.jobs/jobs/228e75c7-c462-4bb3-9bff-82866bb4c919?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A228e75c7-c462-4bb3-9bff-82866bb4c919",
     "location": "🌐 Remote (US)",
     "locations": [
       "US"
@@ -6736,203 +6855,192 @@
     "region": "remote",
     "family": "research_science",
     "level": "director",
-    "skills": [],
-    "posted": "2026-12-16T18:25:27.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$38.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:042925b4-f22d-4451-8ca0-daa8841301f4",
-    "companyId": "company_e49bea78acf14f5d1cc797297d3e2be4",
-    "company": "Everpure",
-    "companyDomain": "everpuredata.com",
-    "role": "Senior Pre-Sales Systems Engineer, Enterprise - Tampa/Orlando",
-    "applyUrl": "https://www.landed.jobs/jobs/042925b4-f22d-4451-8ca0-daa8841301f4?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A042925b4-f22d-4451-8ca0-daa8841301f4",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Orlando, FL",
-      "Tampa, FL",
-      "Florida, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "senior",
     "skills": [
-      "SQL"
+      "Tableau"
     ],
-    "posted": "2026-12-16T18:20:51.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$25.6B valuation",
-      "Public"
-    ]
+    "posted": "2026-12-20T15:24:36.000Z",
+    "companyTier": "U",
+    "companyBadges": []
   },
   {
-    "dedupeKey": "job:37d0cd01-9d5a-4203-bfdf-e77554771301",
-    "companyId": "company_54fa32e30508136031070007f42317d0",
-    "company": "SentinelOne",
-    "companyDomain": "sentinelone.com",
-    "role": "Director, Incident Management",
-    "applyUrl": "https://www.landed.jobs/jobs/37d0cd01-9d5a-4203-bfdf-e77554771301?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A37d0cd01-9d5a-4203-bfdf-e77554771301",
+    "dedupeKey": "job:95bda9e9-793e-43ed-9ace-b4eefcb464a3",
+    "companyId": "company_35dbd8e30cd14bccf1c3d1dda3bcfc3e",
+    "company": "Alice (Formerly ActiveFence)",
+    "companyDomain": "alice.io",
+    "role": "Senior Responsible AI Researcher",
+    "applyUrl": "https://www.landed.jobs/jobs/95bda9e9-793e-43ed-9ace-b4eefcb464a3?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A95bda9e9-793e-43ed-9ace-b4eefcb464a3",
     "location": "🌐 Remote (US)",
     "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "security",
-    "level": "director",
-    "skills": [],
-    "posted": "2026-12-16T17:46:45.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$6.5B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:0f1fef60-1d43-4ea6-9dee-6362e1a8bb21",
-    "companyId": "company_4ccf2fd66701575f6f9741a05f00fc5a",
-    "company": "John Deere",
-    "companyDomain": "deere.com",
-    "role": "GNSS Receiver Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/0f1fef60-1d43-4ea6-9dee-6362e1a8bb21?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A0f1fef60-1d43-4ea6-9dee-6362e1a8bb21",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Torrance, CA",
-      "Urbandale, IA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "software_engineering",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-16T17:01:47.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:e3c888ec-8d81-4eca-8d38-314679e6db3a",
-    "companyId": "company_2e880d985c0cb26418c7385ede8a6ad1",
-    "company": "Zeta Global",
-    "companyDomain": "zetaglobal.com",
-    "role": "Lead Full Stack Engineer, Vertical Apps",
-    "applyUrl": "https://www.landed.jobs/jobs/e3c888ec-8d81-4eca-8d38-314679e6db3a?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ae3c888ec-8d81-4eca-8d38-314679e6db3a",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US",
       "San Francisco, CA"
     ],
     "remote": "remote",
     "region": "remote",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [
+      "model evaluation",
+      "adversarial robustness",
+      "design evaluation methodologies",
+      "build safety benchmarks",
+      "red-teaming protocols",
+      "synthetic simulation platforms"
+    ],
+    "posted": "2026-12-20T15:00:57.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:d04d5d11-32d2-4338-8b1b-929059e1f7ff",
+    "companyId": "company_f4318d5bb6e5b5c941e6d0de49630556",
+    "company": "NielsenIQ",
+    "companyDomain": "nielseniq.com",
+    "role": "Pre-Sales Consultant - GDSN Specialist",
+    "applyUrl": "https://www.landed.jobs/jobs/d04d5d11-32d2-4338-8b1b-929059e1f7ff?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ad04d5d11-32d2-4338-8b1b-929059e1f7ff",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Chicago, IL"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "developer_relations_solutions",
+    "level": "senior",
+    "skills": [
+      "SEO"
+    ],
+    "posted": "2026-12-20T13:07:12.242Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:698e861f-e328-4e14-8618-7243170fc9fc",
+    "companyId": "company_32d152d8021f0b05b9fcdeeddfce6172",
+    "company": "Infinidat",
+    "companyDomain": "infinidat.com",
+    "role": "Principal Software Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/698e861f-e328-4e14-8618-7243170fc9fc?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A698e861f-e328-4e14-8618-7243170fc9fc",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Waltham, MA"
+    ],
+    "remote": "remote",
+    "region": "remote",
     "family": "software_engineering",
-    "level": "staff",
+    "level": "principal",
     "skills": [
-      "go",
+      "remote host communication via SSH (paramiko or equivalent) and WinRM",
+      "Container-based build and deployment experience (Docker and/or Podman)",
+      "CI/CD pipeline experience (GitLab CI or equivalent)",
+      "Direct Infinidat InfiniBox or competitive enterprise array experience (NetApp, Pure, EMC)",
+      "Hypervisor integration experience: VMware ESX/vCenter (pyvmomi), Hyper-V, or Oracle Linux VM",
+      "Podman quadlets and systemd service management"
+    ],
+    "posted": "2026-12-20T12:22:49.000Z",
+    "companyTier": "C",
+    "companyBadges": [
+      "Series D"
+    ]
+  },
+  {
+    "dedupeKey": "job:34869480-76e9-489b-bd4e-0f1e788f9f31",
+    "companyId": "company_35dbd8e30cd14bccf1c3d1dda3bcfc3e",
+    "company": "Alice (Formerly ActiveFence)",
+    "companyDomain": "alice.io",
+    "role": "Senior GenAI Safety Researcher: Frontier Risk",
+    "applyUrl": "https://www.landed.jobs/jobs/34869480-76e9-489b-bd4e-0f1e788f9f31?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A34869480-76e9-489b-bd4e-0f1e788f9f31",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "research_science",
+    "level": "senior",
+    "skills": [
+      "Offensive security"
+    ],
+    "posted": "2026-12-20T05:08:40.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:f2b7b9a4-0cd6-4bd9-9000-3e4f68186ece",
+    "companyId": "company_d3b1f494410bdadeb1cacb5df99e053e",
+    "company": "Syms Strategic Group",
+    "companyDomain": "symssg.com",
+    "role": "Cyber Engineer Principal (Payer EDI)",
+    "applyUrl": "https://www.landed.jobs/jobs/f2b7b9a4-0cd6-4bd9-9000-3e4f68186ece?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Af2b7b9a4-0cd6-4bd9-9000-3e4f68186ece",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Clearwater, FL"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "security",
+    "level": "principal",
+    "skills": [
+      "IaC",
       "Python",
-      "Java",
-      "Ruby",
-      "React",
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-12-20T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:9e2c212b-bdf2-449f-b281-d148d4077c12",
+    "companyId": "company_0356fd034dd1d4cd826c885b72a5ee21",
+    "company": "Travoom",
+    "companyDomain": "travoom.com",
+    "role": "Principal Blockchain, Payments, Gambling & Exchange Architect Rust",
+    "applyUrl": "https://www.landed.jobs/jobs/9e2c212b-bdf2-449f-b281-d148d4077c12?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A9e2c212b-bdf2-449f-b281-d148d4077c12",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Austin, TX"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "principal",
+    "skills": [
+      "payment processing",
+      "Rust",
+      "AWS",
+      "PostgreSQL",
+      "Docker",
+      "CI/CD",
+      "PCI DSS"
+    ],
+    "posted": "2026-12-19T23:38:51.320Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:e0d1ca2b-4145-4d02-b19a-1dad2c0b4470",
+    "companyId": "company_8e75ae07a80ce635c909ff02d4711896",
+    "company": "Neural Earth",
+    "companyDomain": "neural-earth.io",
+    "role": "AI/ML Engineer II",
+    "applyUrl": "https://www.landed.jobs/jobs/e0d1ca2b-4145-4d02-b19a-1dad2c0b4470?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ae0d1ca2b-4145-4d02-b19a-1dad2c0b4470",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "ai_machine_learning",
+    "level": "mid",
+    "skills": [
+      "distributed systems",
       "LLM",
-      "Distributed Systems"
+      "prompting",
+      "computer vision",
+      "fine-tuning"
     ],
-    "posted": "2026-12-16T16:26:28.000Z",
-    "companyTier": "B",
+    "posted": "2026-12-19T14:02:00.309Z",
+    "companyTier": "C",
     "companyBadges": [
-      "$5.4B valuation",
-      "Public"
-    ]
-  },
-  {
-    "dedupeKey": "job:38c51071-0b2d-44d6-bf29-6149a0eb2170",
-    "companyId": "company_a06c54e0ec048bd9cb4c63accd165db5",
-    "company": "Quantum Machines",
-    "companyDomain": "quantum-machines.co",
-    "role": "Quantum Research Lead",
-    "applyUrl": "https://www.landed.jobs/jobs/38c51071-0b2d-44d6-bf29-6149a0eb2170?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A38c51071-0b2d-44d6-bf29-6149a0eb2170",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "East Coast USA Remote"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "mid",
-    "skills": [
-      "quantum device physics",
-      "quantum computing technologies",
-      "materials and industrial fabrication processes",
-      "experimental quantum physics",
-      "superconducting qubits"
-    ],
-    "posted": "2026-12-16T13:59:33.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$700M valuation",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:3940eb53-b1fd-4cc0-8dc0-79afa800f94a",
-    "companyId": "company_a06c54e0ec048bd9cb4c63accd165db5",
-    "company": "Quantum Machines",
-    "companyDomain": "quantum-machines.co",
-    "role": "Quantum Research Lead",
-    "applyUrl": "https://www.landed.jobs/jobs/3940eb53-b1fd-4cc0-8dc0-79afa800f94a?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A3940eb53-b1fd-4cc0-8dc0-79afa800f94a",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "North America USA Remote"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "mid",
-    "skills": [
-      "quantum device physics",
-      "fabrication processes",
-      "qubit measurement",
-      "superconducting qubits"
-    ],
-    "posted": "2026-12-16T13:59:33.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$700M valuation",
-      "Series C"
-    ]
-  },
-  {
-    "dedupeKey": "job:fff79d6e-39d6-4276-a069-81cf0c6412e6",
-    "companyId": "company_a06c54e0ec048bd9cb4c63accd165db5",
-    "company": "Quantum Machines",
-    "companyDomain": "quantum-machines.co",
-    "role": "Quantum Research Lead",
-    "applyUrl": "https://www.landed.jobs/jobs/fff79d6e-39d6-4276-a069-81cf0c6412e6?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Afff79d6e-39d6-4276-a069-81cf0c6412e6",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "West Coast USA Remote"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "mid",
-    "skills": [
-      "quantum device physics",
-      "fabrication processes",
-      "qubit measurement",
-      "superconducting qubits",
-      "experimental quantum physics"
-    ],
-    "posted": "2026-12-16T13:59:33.000Z",
-    "companyTier": "B",
-    "companyBadges": [
-      "$700M valuation",
-      "Series C"
+      "Seed"
     ]
   },
   {
@@ -6995,28 +7103,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:8d3f2c1a-4598-4ef2-92cb-44992450b270",
-    "companyId": "company_2a39a8b7c12e0429380a2553ac7271e3",
-    "company": "Classiq",
-    "companyDomain": "classiq.io",
-    "role": "Quantum Solutions Architect",
-    "applyUrl": "https://www.landed.jobs/jobs/8d3f2c1a-4598-4ef2-92cb-44992450b270?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A8d3f2c1a-4598-4ef2-92cb-44992450b270",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Chicago, IL"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-19T02:01:43.000Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series C"
-    ]
-  },
-  {
     "dedupeKey": "job:a44f6464-9c10-413e-be42-98144870d77c",
     "companyId": "company_407017c2564cf9b7a232862d0ccce666",
     "company": "Hi Rasmus",
@@ -7036,6 +7122,146 @@
       "enterprise deals"
     ],
     "posted": "2026-12-19T01:58:27.104Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:df79e65a-11b1-4ca1-b7c8-ca580032f847",
+    "companyId": "company_f2806297d570c0bbfbe254d36bf6c2a6",
+    "company": "Resultant",
+    "companyDomain": "resultant.com",
+    "role": "Security Engineer",
+    "applyUrl": "https://www.landed.jobs/jobs/df79e65a-11b1-4ca1-b7c8-ca580032f847?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Adf79e65a-11b1-4ca1-b7c8-ca580032f847",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "Indianapolis, IN"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "security",
+    "level": "senior",
+    "skills": [
+      "penetration testing",
+      "AWS",
+      "Azure"
+    ],
+    "posted": "2026-12-19T01:03:37.465Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:0e1c8a9e-1825-4e9c-b555-39621e85a23b",
+    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
+    "company": "Ford",
+    "companyDomain": "ford.com",
+    "role": "Senior Software Development Engineer, iOS",
+    "applyUrl": "https://www.landed.jobs/jobs/0e1c8a9e-1825-4e9c-b555-39621e85a23b?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A0e1c8a9e-1825-4e9c-b555-39621e85a23b",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [
+      "Swift",
+      "Observability",
+      "iOS development"
+    ],
+    "posted": "2026-12-19T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:167ecb53-16c8-423c-9aeb-884ca5369ad8",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "Data Analyst - Junior",
+    "applyUrl": "https://www.landed.jobs/jobs/167ecb53-16c8-423c-9aeb-884ca5369ad8?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A167ecb53-16c8-423c-9aeb-884ca5369ad8",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "entry",
+    "skills": [
+      "AWS"
+    ],
+    "posted": "2026-12-19T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:272defd0-2e5e-4d93-9d1b-27ebf35a8693",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "Business Analyst - Junior",
+    "applyUrl": "https://www.landed.jobs/jobs/272defd0-2e5e-4d93-9d1b-27ebf35a8693?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A272defd0-2e5e-4d93-9d1b-27ebf35a8693",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "entry",
+    "skills": [],
+    "posted": "2026-12-19T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:272fe9be-56e6-4530-a76c-1a940c4aac54",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "Integration Developer - Mid",
+    "applyUrl": "https://www.landed.jobs/jobs/272fe9be-56e6-4530-a76c-1a940c4aac54?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A272fe9be-56e6-4530-a76c-1a940c4aac54",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "mid",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "REST APIs",
+      "js",
+      "Java",
+      "Kafka",
+      "Terraform",
+      "PySpark"
+    ],
+    "posted": "2026-12-19T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:313f4c2d-1cf8-461c-8559-3898ba876224",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "Business Analyst - Mid",
+    "applyUrl": "https://www.landed.jobs/jobs/313f4c2d-1cf8-461c-8559-3898ba876224?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A313f4c2d-1cf8-461c-8559-3898ba876224",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "mid",
+    "skills": [],
+    "posted": "2026-12-19T00:00:00.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -7062,6 +7288,26 @@
     "companyBadges": []
   },
   {
+    "dedupeKey": "job:411af9a8-4551-4462-8a8a-772bb704d204",
+    "companyId": "company_ca540b7ff73e2a828d7e55151e7400a0",
+    "company": "Praxis Engineering",
+    "companyDomain": "praxiseng.com",
+    "role": "508 Docs Specialist",
+    "applyUrl": "https://www.landed.jobs/jobs/411af9a8-4551-4462-8a8a-772bb704d204?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A411af9a8-4551-4462-8a8a-772bb704d204",
+    "location": "🌐 Remote (US)",
+    "locations": [
+      "US"
+    ],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "senior",
+    "skills": [],
+    "posted": "2026-12-19T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
     "dedupeKey": "job:5ee282ff-b452-4136-9c01-ae9c0ed7f874",
     "companyId": "company_efeb9d0d02f1df40d0c537b3ff1f30e4",
     "company": "Availity",
@@ -7076,6 +7322,64 @@
     "region": "remote",
     "family": "data_science_analytics",
     "level": "",
+    "skills": [],
+    "posted": "2026-12-19T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:7fdc57d6-2e7a-418f-856d-359bd8fe442b",
+    "companyId": "company_63e4dde4eb8402c4975e52d83fc5adf1",
+    "company": "Brightvision",
+    "companyDomain": "brightvision.com",
+    "role": "Data Engineering Lead",
+    "applyUrl": "https://www.landed.jobs/jobs/7fdc57d6-2e7a-418f-856d-359bd8fe442b?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A7fdc57d6-2e7a-418f-856d-359bd8fe442b",
+    "location": "🌐 Remote (US)",
+    "locations": [],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_engineering",
+    "level": "staff",
+    "skills": [
+      "SQL"
+    ],
+    "posted": "2026-12-19T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:99193498-f481-40ec-a1f7-6d31068943ec",
+    "companyId": "company_63e4dde4eb8402c4975e52d83fc5adf1",
+    "company": "Brightvision",
+    "companyDomain": "brightvision.com",
+    "role": "ETL Data Analyst",
+    "applyUrl": "https://www.landed.jobs/jobs/99193498-f481-40ec-a1f7-6d31068943ec?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A99193498-f481-40ec-a1f7-6d31068943ec",
+    "location": "🌐 Remote (US)",
+    "locations": [],
+    "remote": "remote",
+    "region": "remote",
+    "family": "data_science_analytics",
+    "level": "staff",
+    "skills": [
+      "SQL"
+    ],
+    "posted": "2026-12-19T00:00:00.000Z",
+    "companyTier": "U",
+    "companyBadges": []
+  },
+  {
+    "dedupeKey": "job:c959ce07-e1e4-4799-ac8a-e837410b91bc",
+    "companyId": "company_63e4dde4eb8402c4975e52d83fc5adf1",
+    "company": "Brightvision",
+    "companyDomain": "brightvision.com",
+    "role": "Mainframe Systems Programmer",
+    "applyUrl": "https://www.landed.jobs/jobs/c959ce07-e1e4-4799-ac8a-e837410b91bc?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ac959ce07-e1e4-4799-ac8a-e837410b91bc",
+    "location": "🌐 Remote (US)",
+    "locations": [],
+    "remote": "remote",
+    "region": "remote",
+    "family": "software_engineering",
+    "level": "staff",
     "skills": [],
     "posted": "2026-12-19T00:00:00.000Z",
     "companyTier": "U",
@@ -7385,39 +7689,6 @@
     "companyBadges": []
   },
   {
-    "dedupeKey": "job:74ecb6f8-09cd-4d0f-8550-72139d93af92",
-    "companyId": "company_35dbd8e30cd14bccf1c3d1dda3bcfc3e",
-    "company": "Alice (Formerly ActiveFence)",
-    "companyDomain": "alice.io",
-    "role": "Principal AI Research Cybersecurity Scientist (East Coast)",
-    "applyUrl": "https://www.landed.jobs/jobs/74ecb6f8-09cd-4d0f-8550-72139d93af92?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A74ecb6f8-09cd-4d0f-8550-72139d93af92",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "principal",
-    "skills": [
-      "Python",
-      "PyTorch",
-      "LLMs",
-      "foundation models",
-      "benchmarking",
-      "evaluation methodologies",
-      "autonomous security agents",
-      "vulnerability research",
-      "penetration-testing automation",
-      "LLM red teaming",
-      "adversarial machine learning",
-      "prompt injection"
-    ],
-    "posted": "2026-12-18T22:47:17.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
     "dedupeKey": "job:e00d1465-0f69-4529-a052-4d7ebb570797",
     "companyId": "company_58bfe60c222ae94f9aa947c0af1450fa",
     "company": "Amira Learning",
@@ -7481,28 +7752,6 @@
       "SQL"
     ],
     "posted": "2026-12-18T22:29:03.726Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:34869480-76e9-489b-bd4e-0f1e788f9f31",
-    "companyId": "company_35dbd8e30cd14bccf1c3d1dda3bcfc3e",
-    "company": "Alice (Formerly ActiveFence)",
-    "companyDomain": "alice.io",
-    "role": "Senior GenAI Safety Researcher: Frontier Risk",
-    "applyUrl": "https://www.landed.jobs/jobs/34869480-76e9-489b-bd4e-0f1e788f9f31?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A34869480-76e9-489b-bd4e-0f1e788f9f31",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "research_science",
-    "level": "senior",
-    "skills": [
-      "Offensive security"
-    ],
-    "posted": "2026-12-18T22:15:19.000Z",
     "companyTier": "U",
     "companyBadges": []
   },
@@ -7846,285 +8095,6 @@
       "Fine-tuning"
     ],
     "posted": "2026-12-18T21:11:48.640Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:24830373-0091-49cd-b3a6-031a48759e69",
-    "companyId": "company_594183c0c5653b6c3b56a67928ceda47",
-    "company": "EverAI",
-    "companyDomain": "everai.ai",
-    "role": "LLM Engineer — Post-Training (Remote - Georgia)",
-    "applyUrl": "https://www.landed.jobs/jobs/24830373-0091-49cd-b3a6-031a48759e69?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A24830373-0091-49cd-b3a6-031a48759e69",
-    "location": "🌐 Remote (Georgia)",
-    "locations": [
-      "Georgia"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "",
-    "skills": [
-      "Fine-tuning"
-    ],
-    "posted": "2026-12-18T21:11:23.024Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:b9879e68-cb93-45ea-9706-f0b0ffa5cfb8",
-    "companyId": "company_e63ebb086083a4c30f0adf69bfa35b73",
-    "company": "Axios",
-    "companyDomain": "axios.com",
-    "role": "Revenue Analyst",
-    "applyUrl": "https://www.landed.jobs/jobs/b9879e68-cb93-45ea-9706-f0b0ffa5cfb8?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ab9879e68-cb93-45ea-9706-f0b0ffa5cfb8",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Washington, D.C., DC"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_science_analytics",
-    "level": "entry",
-    "skills": [
-      "Go",
-      "Salesforce"
-    ],
-    "posted": "2026-12-18T21:10:54.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:7d4f53f7-d3c9-4a79-a1c4-a566fb5a06a0",
-    "companyId": "company_594183c0c5653b6c3b56a67928ceda47",
-    "company": "EverAI",
-    "companyDomain": "everai.ai",
-    "role": "LLM Engineer — Post-Training (Remote - Armenia)",
-    "applyUrl": "https://www.landed.jobs/jobs/7d4f53f7-d3c9-4a79-a1c4-a566fb5a06a0?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A7d4f53f7-d3c9-4a79-a1c4-a566fb5a06a0",
-    "location": "🌐 Remote (Armenia)",
-    "locations": [
-      "Armenia"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "",
-    "skills": [
-      "Fine-tuning"
-    ],
-    "posted": "2026-12-18T21:10:52.656Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:8b847af2-d489-4c8a-b035-ed9ba7b86d20",
-    "companyId": "company_594183c0c5653b6c3b56a67928ceda47",
-    "company": "EverAI",
-    "companyDomain": "everai.ai",
-    "role": "LLM Engineer — Post-Training (Remote - Serbia)",
-    "applyUrl": "https://www.landed.jobs/jobs/8b847af2-d489-4c8a-b035-ed9ba7b86d20?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A8b847af2-d489-4c8a-b035-ed9ba7b86d20",
-    "location": "🌐 Remote (Serbia)",
-    "locations": [
-      "Serbia"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "",
-    "skills": [
-      "Fine-tuning"
-    ],
-    "posted": "2026-12-18T21:10:22.575Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:16e12f0c-4c02-4092-a9ed-afc24b7c60b4",
-    "companyId": "company_594183c0c5653b6c3b56a67928ceda47",
-    "company": "EverAI",
-    "companyDomain": "everai.ai",
-    "role": "LLM Engineer — Post-Training (Remote - Greece)",
-    "applyUrl": "https://www.landed.jobs/jobs/16e12f0c-4c02-4092-a9ed-afc24b7c60b4?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A16e12f0c-4c02-4092-a9ed-afc24b7c60b4",
-    "location": "🌐 Remote (Greece)",
-    "locations": [
-      "Greece"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "",
-    "skills": [
-      "Fine-tuning"
-    ],
-    "posted": "2026-12-18T21:09:52.617Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:76554ec3-f5ed-4cb4-a3eb-b517ce90bc47",
-    "companyId": "company_355ed7795830819bb98f216df11fee05",
-    "company": "Root Insurance",
-    "companyDomain": "joinroot.com",
-    "role": "Staff Data Scientist / ML Engineer",
-    "applyUrl": "https://www.landed.jobs/jobs/76554ec3-f5ed-4cb4-a3eb-b517ce90bc47?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A76554ec3-f5ed-4cb4-a3eb-b517ce90bc47",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "ai_machine_learning",
-    "level": "staff",
-    "skills": [
-      "Python",
-      "SQL",
-      "CI/CD",
-      "causal inference"
-    ],
-    "posted": "2026-12-18T21:08:50.987Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:aa9a33b6-55a3-43b9-bbea-d039e53a0826",
-    "companyId": "company_4f42b12f50b82bcb0ca71d0bd3d02d23",
-    "company": "Canals",
-    "companyDomain": "canals.ai",
-    "role": "Senior Product Designer",
-    "applyUrl": "https://www.landed.jobs/jobs/aa9a33b6-55a3-43b9-bbea-d039e53a0826?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Aaa9a33b6-55a3-43b9-bbea-d039e53a0826",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "New York City, NY"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "design_research",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-18T21:06:31.145Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:10b7cc6a-a0b7-4def-89c5-4eb2f86e8080",
-    "companyId": "company_e1d3eaf25595f01bb932ab41cf3ba5b1",
-    "company": "Orion Innovation",
-    "companyDomain": "orioninc.com",
-    "role": "206840 - Data Architect-Snr",
-    "applyUrl": "https://www.landed.jobs/jobs/10b7cc6a-a0b7-4def-89c5-4eb2f86e8080?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A10b7cc6a-a0b7-4def-89c5-4eb2f86e8080",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "data_engineering",
-    "level": "staff",
-    "skills": [
-      "Databricks",
-      "Azure",
-      "SQL",
-      "Spark",
-      "CI/CD"
-    ],
-    "posted": "2026-12-18T21:06:25.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:d261488e-93c5-4609-aafb-80e6ec5a8630",
-    "companyId": "company_4f42b12f50b82bcb0ca71d0bd3d02d23",
-    "company": "Canals",
-    "companyDomain": "canals.ai",
-    "role": "Senior Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/d261488e-93c5-4609-aafb-80e6ec5a8630?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ad261488e-93c5-4609-aafb-80e6ec5a8630",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Denver, CO",
-      "New York City, NY",
-      "San Francisco, CA",
-      "Seattle, WA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "senior",
-    "skills": [],
-    "posted": "2026-12-18T21:05:37.405Z",
-    "companyTier": "C",
-    "companyBadges": [
-      "Series A"
-    ]
-  },
-  {
-    "dedupeKey": "job:7591e88a-ae16-47eb-a528-c7391ef37c2b",
-    "companyId": "company_f990f7e144194cd2d403c219b41a07c3",
-    "company": "Ford",
-    "companyDomain": "ford.com",
-    "role": "Technical Product Manager",
-    "applyUrl": "https://www.landed.jobs/jobs/7591e88a-ae16-47eb-a528-c7391ef37c2b?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A7591e88a-ae16-47eb-a528-c7391ef37c2b",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "",
-    "skills": [
-      "Google Cloud",
-      "Kubernetes",
-      "Terraform",
-      "CI/CD",
-      "Python",
-      "Go"
-    ],
-    "posted": "2026-12-18T20:55:43.000Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:1b3fbd4b-6159-4dac-8ce0-342f1fa51564",
-    "companyId": "company_ec937250744b163e7b2087c9b1cd0692",
-    "company": "The Dyrt",
-    "companyDomain": "thedyrt.com",
-    "role": "Growth Product Manager, Part-Time (Fully Remote)",
-    "applyUrl": "https://www.landed.jobs/jobs/1b3fbd4b-6159-4dac-8ce0-342f1fa51564?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3A1b3fbd4b-6159-4dac-8ce0-342f1fa51564",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "US"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "product_management",
-    "level": "mid",
-    "skills": [],
-    "posted": "2026-12-18T20:55:16.190Z",
-    "companyTier": "U",
-    "companyBadges": []
-  },
-  {
-    "dedupeKey": "job:e6878ee4-5146-4823-96a5-8339ce25614e",
-    "companyId": "company_a9daa9e690a23d238c1bf2fe202019a7",
-    "company": "Red Cell Partners",
-    "companyDomain": "redcellpartners.com",
-    "role": "Head of Solutions Engineering",
-    "applyUrl": "https://www.landed.jobs/jobs/e6878ee4-5146-4823-96a5-8339ce25614e?utm_source=github&utm_medium=referral&utm_campaign=github-remote-tech-jobs&utm_content=job%3Ae6878ee4-5146-4823-96a5-8339ce25614e",
-    "location": "🌐 Remote (US)",
-    "locations": [
-      "Washington, D.C., DC",
-      "McLean, VA"
-    ],
-    "remote": "remote",
-    "region": "remote",
-    "family": "developer_relations_solutions",
-    "level": "director",
-    "skills": [
-      "LLM"
-    ],
-    "posted": "2026-12-18T20:54:47.000Z",
     "companyTier": "U",
     "companyBadges": []
   }
